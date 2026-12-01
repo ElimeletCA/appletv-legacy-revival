@@ -8,3 +8,4 @@
 - Usa los niveles CONFIRMADO-FUENTE, CONFIRMADO-FIRMWARE, VALIDADO-OFFLINE, VALIDADO-FÍSICO, HIPÓTESIS, BLOQUEADO y DESCARTADO. Registra evidencia y distingue capacidades técnicas, permisos del servicio y resultados sobre hardware.
 - Lee [STATUS.md](STATUS.md), [DECISIONS.md](DECISIONS.md) y [HANDOFF.md](HANDOFF.md). M2 dejó una appliance experimental y una receta macOS con Kit de PlexATV3 fijado. Todavía falta enlazarla con el SDK oficial y comprobar la carga.
 - Preserva archivos existentes. Excluye firmware, SDK, credenciales y artefactos de Git. El propietario autorizó publicar el repositorio de este proyecto en GitHub y actualizar `main` al cerrar hitos auditados. Mantén el alcance de privacidad y licencias.
+- Sigue la política permanente de [SECURITY.md](SECURITY.md). Usa marcadores sanitizados, revisa el diff y ejecuta explícitamente `python tools/security/audit_publication.py --history` antes de publicar. Un hallazgo o una duda de privacidad detiene el push.

@@ -1,4 +1,12 @@
 /.local/
+/.private/
+*.pcap
+*.pcapng
+*.log
+*.pfx
+credentials*
+secrets*
+config.local*
 /.venv/
 **/__pycache__/
 *.pyc

@@ -1,4 +1,4 @@
-# Continuación de M2
+# Continuación de M3
 
 **Equipo objetivo** · A1427 / AppleTV3,1 / J33AP / 12H1006 · Apple TV Software 7.9.
 
@@ -7,6 +7,7 @@
 - Árbol de firmware e inventario existentes. El contraste nuevo y acotado se reproduce con `tools/firmware/m2_evidence.py` sobre ese árbol.
 - Experimento Objective-C con catálogo local, tres resoluciones, foco IR, AVPlayer y retorno. El shell, plist e icono se verificaron en Windows. Compilación Objective-C, enlace, empaquetado final y ejecución física pendientes.
 - Kit externo fijado a `cc928765034edac85797d74e46c012eaad196039`. El build solo consume el subconjunto documentado.
+- Protección local de publicación y política permanente en [SECURITY.md](SECURITY.md). M3 añadió manejo de fallo de estado y de inicialización de AVPlayer. Quedan pendientes compilación y pruebas físicas.
 
 ## Próximas verificaciones
 

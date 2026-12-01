@@ -13,6 +13,12 @@ M2 dejó el código y la receta preparados. En Windows se verificaron sintaxis d
 
 ## Build y verificación
 
+En el Mac basta clonar el repositorio público y el checkout fijado de PlexATV3. Alternativamente, transferir `experiments/native-client/`, `experiments/multimedia/samples.py` y `tools/firmware/inventory.py` conservando rutas. Regenerar los tres MP4 en el Mac o transferir solo las muestras sintéticas ya generadas a `experiments/multimedia/output/`. El IPSW, los archivos extraídos y los datos privados quedan en la estación original.
+
+Iniciar sesión en [Apple Developer Downloads](https://developer.apple.com/download/all/) y buscar Xcode 6.4. Abrir el DMG en modo lectura y localizar el SDK bajo `Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/` y el binario `ld` en `Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/`. Copiar ambos a un directorio local fuera del repositorio. Confirmar el SDK y el enlazador por separado. La descarga oficial requiere acceso a una cuenta y no se efectuó en Windows.
+
+Verificar que el Clang emitirá el target con `xcrun clang -target armv7-apple-ios8.0 -isysroot "$SDK_84" -### -x objective-c -c /dev/null`. Para confirmar soporte real, ejecutar la misma orden sin `-###` y con `-o /dev/null` en el Mac. En Apple Silicon comprobar `file "$LD64_242"` y ejecutar `arch -x86_64 "$LD64_242" -v`. Si macOS indica que falta Rosetta, seguir la instalación oficial antes del build. El comando `-v` debe identificar la familia 242. Comprobar también `command -v ldid python3 ffmpeg ffprobe`. [Rosetta](https://support.apple.com/en-us/102527)
+
 ```bash
 mkdir -p .local
 git clone https://github.com/huguesdelamure/PlexATV3.git .local/plexatv3

@@ -1,4 +1,4 @@
-# Estado M2 al 1 de diciembre de 2026
+# Estado M3 al 1 de diciembre de 2026
 
 | Área | Evidencia | Estado |
 | --- | --- | --- |
@@ -10,6 +10,6 @@
 | Ejecución en Apple TV | Firmware original. AirPlay histórico confirmado por el propietario | H5–H10 pendientes |
 | YouTube | Búsqueda y metadatos documentados. Compatibilidad del IFrame oficial pendiente | H8 bloqueado para reproducción |
 
-Estimaciones conservadoras sobre el objetivo completo: **23 % global, 69 % investigación, 23 % implementación, 43 % validación offline y 0 % validación física nueva**. Autonomía observada A0 por el AirPlay previo.
+Estimación conservadora del objetivo completo: **25 % global, 0 % validación física nueva y autonomía observada A0**. M3 incorporó la auditoría de publicación y corrigió el manejo de fallos de inicialización, estado y pausa del reproductor. El bundle sigue sin compilar ni enlazar en macOS.
 
 El siguiente paso offline es enlazar y examinar el bundle en macOS con el SDK y ld64 de Apple. La primera verificación física autorizada sigue siendo registrar el menú y el mando IR en stock. [Continuación](HANDOFF.md)

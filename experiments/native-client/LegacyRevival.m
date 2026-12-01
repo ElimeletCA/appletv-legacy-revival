@@ -5,6 +5,7 @@
 #include "catalogue.h"
 
 static NSString *const LRTitle = @"Legacy Revival";
+static char LRItemStatusContext;
 
 @interface LRScreen : PXScreen
 @end
@@ -14,6 +15,8 @@ static NSString *const LRTitle = @"Legacy Revival";
     AVPlayer *_player;
     AVPlayerLayer *_video;
     NSString *_error;
+    BOOL _observingStatus;
+    BOOL _wantsPlayback;
 }
 
 - (instancetype)init {
@@ -62,6 +65,10 @@ static NSString *const LRTitle = @"Legacy Revival";
 }
 
 - (void)releasePlayback {
+    if (_observingStatus) {
+        [_player.currentItem removeObserver:self forKeyPath:@"status" context:&LRItemStatusContext];
+        _observingStatus = NO;
+    }
     if (_player.currentItem) {
         [[NSNotificationCenter defaultCenter] removeObserver:self name:nil object:_player.currentItem];
     }
@@ -72,16 +79,31 @@ static NSString *const LRTitle = @"Legacy Revival";
     _player = nil;
 }
 
-- (void)playbackFinished:(NSNotification *)notification {
+- (void)finishItem:(AVPlayerItem *)item error:(NSString *)error {
     dispatch_async(dispatch_get_main_queue(), ^{
-        if (notification.object != self->_player.currentItem) return;
-        if ([notification.name isEqualToString:AVPlayerItemFailedToPlayToEndTimeNotification]) {
-            self->_error = @"No se pudo reproducir la muestra.";
-        }
+        if (item != self->_player.currentItem) return;
+        self->_error = error;
         [self releasePlayback];
         catalogue_handle(&self->_catalogue, CATALOGUE_END);
         [self drawCatalogue];
     });
+}
+
+- (void)playbackFinished:(NSNotification *)notification {
+    BOOL failed = [notification.name isEqualToString:AVPlayerItemFailedToPlayToEndTimeNotification];
+    [self finishItem:notification.object error:failed ? @"No se pudo reproducir la muestra." : nil];
+}
+
+- (void)observeValueForKeyPath:(NSString *)keyPath ofObject:(id)object
+                       change:(NSDictionary *)change context:(void *)context {
+    if (context != &LRItemStatusContext) {
+        [super observeValueForKeyPath:keyPath ofObject:object change:change context:context];
+        return;
+    }
+    AVPlayerItem *item = object;
+    if (item.status == AVPlayerItemStatusFailed) {
+        [self finishItem:item error:@"No se pudo abrir el vídeo de prueba."];
+    }
 }
 
 - (void)playSample {
@@ -96,8 +118,15 @@ static NSString *const LRTitle = @"Legacy Revival";
         return;
     }
     AVPlayerItem *item = [AVPlayerItem playerItemWithURL:url];
-    _player = [AVPlayer playerWithPlayerItem:item];
-    _video = [AVPlayerLayer playerLayerWithPlayer:_player];
+    _player = item ? [AVPlayer playerWithPlayerItem:item] : nil;
+    _video = _player ? [AVPlayerLayer playerLayerWithPlayer:_player] : nil;
+    if (!_video) {
+        [self releasePlayback];
+        _error = @"No se pudo inicializar el reproductor.";
+        catalogue_handle(&_catalogue, CATALOGUE_END);
+        [self drawCatalogue];
+        return;
+    }
     _video.frame = self.layer.bounds;
     _video.videoGravity = AVLayerVideoGravityResizeAspect;
     self.layer.sublayers = nil;
@@ -108,12 +137,17 @@ static NSString *const LRTitle = @"Legacy Revival";
                    name:AVPlayerItemDidPlayToEndTimeNotification object:item];
     [center addObserver:self selector:@selector(playbackFinished:)
                    name:AVPlayerItemFailedToPlayToEndTimeNotification object:item];
+    _observingStatus = YES;
+    [item addObserver:self forKeyPath:@"status" options:NSKeyValueObservingOptionInitial
+              context:&LRItemStatusContext];
+    _wantsPlayback = YES;
     [_player play];
 }
 
 - (BOOL)handleKey:(PXKey)key {
     if (_catalogue.page == CATALOGUE_PLAYBACK && (key == PXKeyPlayPause || key == PXKeySelect)) {
-        if (_player.rate == 0) [_player play];
+        _wantsPlayback = !_wantsPlayback;
+        if (_wantsPlayback) [_player play];
         else [_player pause];
         return YES;
     }
@@ -146,8 +180,7 @@ static NSString *const LRTitle = @"Legacy Revival";
 }
 
 - (void)dealloc {
-    [[NSNotificationCenter defaultCenter] removeObserver:self];
-    [_player pause];
+    [self releasePlayback];
 }
 @end
 
