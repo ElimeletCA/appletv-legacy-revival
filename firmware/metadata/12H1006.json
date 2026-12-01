@@ -1,0 +1,39 @@
+{
+  "url": "https://updates.cdn-apple.com/2022/ios/002-77725-20220309-8070E2E2-28B3-463C-96F0-A6FAC4D86F1D/AppleTV3,1_8.4.3_12H1006_Restore.ipsw",
+  "bytes": 917781075,
+  "sha256": "6c8aa9ba2340bd74e79cdefd14d9ce2e06c5e6d2aed611b7802ff5e8f06b76c7",
+  "build": "12H1006",
+  "product_version": "8.4.4",
+  "restore_product_version": "8.4.4",
+  "restore_marketing_version": "8.4.3",
+  "supported_products": [
+    "AppleTV3,1"
+  ],
+  "build_train": "DonnerTideUpdate",
+  "device_map": [
+    {
+      "BDID": 8,
+      "BoardConfig": "j33ap",
+      "CPID": 35138,
+      "Platform": "s5l8942x",
+      "SCEP": 16
+    }
+  ],
+  "restore_behavior": "Erase",
+  "rootfs_zip_bytes": 894695936,
+  "manifest_components": {
+    "AppleLogo": "Firmware/all_flash/all_flash.j33ap.production/applelogo~appletv.s5l8942x.img3",
+    "DeviceTree": "Firmware/all_flash/all_flash.j33ap.production/DeviceTree.j33ap.img3",
+    "KernelCache": "kernelcache.release.j33",
+    "LLB": "Firmware/all_flash/all_flash.j33ap.production/LLB.j33.RELEASE.img3",
+    "OS": "048-37450-138.dmg",
+    "RecoveryMode": "Firmware/all_flash/all_flash.j33ap.production/recoverymode@1080~appletv.s5l8942x.img3",
+    "RestoreDeviceTree": "Firmware/all_flash/all_flash.j33ap.production/DeviceTree.j33ap.img3",
+    "RestoreKernelCache": "kernelcache.release.j33",
+    "RestoreLogo": "Firmware/all_flash/all_flash.j33ap.production/applelogo~appletv.s5l8942x.img3",
+    "RestoreRamDisk": "048-37443-138.dmg",
+    "iBEC": "Firmware/dfu/iBEC.j33.RELEASE.dfu",
+    "iBSS": "Firmware/dfu/iBSS.j33.RELEASE.dfu",
+    "iBoot": "Firmware/all_flash/all_flash.j33ap.production/iBoot.j33.RELEASE.img3"
+  }
+}

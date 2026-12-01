@@ -1,0 +1,298 @@
+{
+  "build": "12H1006",
+  "sources": {
+    "lowtide_sha256": "7fdd41ded47a510a0482585822d5633fb4dd464d3a6ad927bb37ce9d93036dfc",
+    "cache_sha256": "518b87ad3470fbd20462f6255cd6ab537d7b5739d851ffd7993dabf1c5710fc7",
+    "dyld_sha256": "52ff58c3eb2c0d63eb440b1ea453e81dc3bf516f2910c3fa6dfb4d78e95587fb"
+  },
+  "lowtide": {
+    "null_terminated_strings": {
+      "BRController": 1,
+      "BRBaseAppliance": 1,
+      "BRAppliance": 1,
+      "BRApplianceCategory": 1,
+      "applianceCategories": 3,
+      "controllerForIdentifier:args:": 1,
+      "applianceController": 1,
+      "rootController": 1,
+      "brEventAction:": 1,
+      "layoutSubcontrols": 2,
+      "wasPushed": 1,
+      "wasPopped": 1,
+      "AddSite": 4,
+      "URLBag": 7,
+      "menuIconURL": 2,
+      "isReadFromLocal": 1,
+      "ATVAppViewController": 1,
+      "MCProfileConnection": 2
+    },
+    "class_symbols": [],
+    "local_partners": [
+      {
+        "merchant": "itms",
+        "isReadFromLocal": "YES"
+      },
+      {
+        "merchant": "apollo",
+        "isReadFromLocal": "YES"
+      }
+    ],
+    "xml_elements": [
+      "search",
+      "searchResults",
+      "videoPlayer",
+      "httpFileVideoAsset",
+      "httpLiveStreamingVideoAsset"
+    ],
+    "profile_service_exists": true
+  },
+  "dyld": {
+    "architecture": "armv7",
+    "minimum_ios": "8.4.0"
+  },
+  "youtubeatv": {
+    "path": "/System/Library/PrivateFrameworks/YouTubeATV.framework/YouTubeATV",
+    "cache_offset": 195444736,
+    "direct_dependencies": [
+      "/usr/lib/liblockdown.dylib",
+      "/usr/lib/libMobileGestalt.dylib",
+      "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+      "/System/Library/PrivateFrameworks/Celestial.framework/Celestial",
+      "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+      "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+      "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libsqlite3.dylib",
+      "/usr/lib/libxml2.2.dylib",
+      "/System/Library/Frameworks/Security.framework/Security",
+      "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+      "/System/Library/Frameworks/WebKit.framework/WebKit",
+      "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+      "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+      "/System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "selected_nlist_symbols": [
+      {
+        "name": "_OBJC_CLASS_$_YTAccountAuthenticator",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTAccountFeedRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTAuthenticatedAccountPost",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTAuthenticator",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTAuthenticatorDeferredRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTBookmarksVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTCaptionTrack",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTCaptionsRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTCategoriesRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTCommentsRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTDeviceAuthenticator",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTFavoritesController",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTFeaturedVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTFeedRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTHistoryVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTImageLoad",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTImageLoader",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTMoreByAuthorVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTMostViewedVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTMutableURLRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTMyVideosVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTPersistentVideoList",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTProtectedDefaults",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTRecentlyAddedVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTRelatedVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTSearchRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTSearchSuggestionsRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTSearchVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTSubscriptionsRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTSubscriptionsVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTTestVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTTimeQualifiedVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTTopRatedVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTUserProfile",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTUserProfileRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTVideo",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTVideoDataSource",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTVideoReference",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTWebServiceConfig",
+        "kind": "defined"
+      },
+      {
+        "name": "_OBJC_CLASS_$_YTXMLHTTPRequest",
+        "kind": "defined"
+      },
+      {
+        "name": "_YouTubeAcceptLanguage",
+        "kind": "defined"
+      },
+      {
+        "name": "_YouTubeAccountKey",
+        "kind": "defined"
+      },
+      {
+        "name": "_YouTubeInitWebServiceConfig",
+        "kind": "defined"
+      },
+      {
+        "name": "_YouTubeKeychainServiceKey",
+        "kind": "defined"
+      },
+      {
+        "name": "_YouTubeLocalizableStringsBundle",
+        "kind": "defined"
+      },
+      {
+        "name": "_YouTubePlatformName",
+        "kind": "defined"
+      },
+      {
+        "name": "_YouTubeUserAgent",
+        "kind": "defined"
+      },
+      {
+        "name": "_kRUIYTAccountTokenErrorKey",
+        "kind": "defined"
+      },
+      {
+        "name": "_kRUIYTAccountTokenKey",
+        "kind": "defined"
+      },
+      {
+        "name": "_kRUIYTPasswordKey",
+        "kind": "defined"
+      },
+      {
+        "name": "_kRUIYTUsernameKey",
+        "kind": "defined"
+      },
+      {
+        "name": "_kRUIYTYouTubeNameKey",
+        "kind": "defined"
+      }
+    ],
+    "english_resources": [
+      {
+        "path": "System/Library/PrivateFrameworks/YouTubeATV.framework/English.lproj/InfoPlist.strings",
+        "sha256": "9f6f3bb5b68e961eeea7772772974bc0f7643364a270977412ddb6d5abadb411",
+        "entries": 2
+      },
+      {
+        "path": "System/Library/PrivateFrameworks/YouTubeATV.framework/English.lproj/Localizable.strings",
+        "sha256": "aa80b5eea35f14ed9e0f5f3637acca9b2c0137daf1d3e1b20684ebe7368adc15",
+        "entries": 10
+      }
+    ]
+  }
+}

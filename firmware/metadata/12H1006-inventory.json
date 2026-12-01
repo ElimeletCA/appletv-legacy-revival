@@ -1,0 +1,2677 @@
+{
+  "binaries": [
+    {
+      "path": "/Applications/AdSheet.app/AdSheet",
+      "bytes": 705072,
+      "sha256": "c72d6cac67aa122953d142d0fe075515fe61464337d0f763bcf91de59d47f9a4",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities",
+          "/System/Library/PrivateFrameworks/iAdServices.framework/iAdServices",
+          "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+          "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+          "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+          "/System/Library/Frameworks/Accounts.framework/Accounts",
+          "/System/Library/Frameworks/AddressBook.framework/AddressBook",
+          "/System/Library/Frameworks/AdSupport.framework/AdSupport",
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary",
+          "/System/Library/PrivateFrameworks/AITTarget.framework/AITTarget",
+          "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+          "/System/Library/PrivateFrameworks/Bom.framework/Bom",
+          "/System/Library/PrivateFrameworks/Celestial.framework/Celestial",
+          "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+          "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+          "/System/Library/Frameworks/CoreLocation.framework/CoreLocation",
+          "/System/Library/Frameworks/CoreTelephony.framework/CoreTelephony",
+          "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+          "/System/Library/Frameworks/iAd.framework/iAd",
+          "/System/Library/PrivateFrameworks/iAdCore.framework/iAdCore",
+          "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+          "/System/Library/Frameworks/MapKit.framework/MapKit",
+          "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+          "/System/Library/Frameworks/EventKit.framework/EventKit",
+          "/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore",
+          "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+          "/System/Library/Frameworks/QuickLook.framework/QuickLook",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+          "/System/Library/PrivateFrameworks/StoreServices.framework/StoreServices",
+          "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+          "/System/Library/PrivateFrameworks/WebCore.framework/WebCore",
+          "/System/Library/Frameworks/WebKit.framework/WebKit",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/usr/lib/libMobileGestalt.dylib",
+          "/usr/lib/libc++.1.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/usr/lib/libobjc.A.dylib"
+        ],
+        "symbol_table_entries": 629,
+        "symbol_string_bytes": 17696,
+        "selected_symbols": [
+          {
+            "name": "_OBJC_CLASS_$_UIWebView",
+            "kind": "undefined"
+          },
+          {
+            "name": "_OBJC_CLASS_$_WebView",
+            "kind": "undefined"
+          },
+          {
+            "name": "_OBJC_CLASS_$__UIWebViewController",
+            "kind": "undefined"
+          },
+          {
+            "name": "_OBJC_CLASS_$__UIWebViewSettings",
+            "kind": "undefined"
+          },
+          {
+            "name": "_OBJC_METACLASS_$_UIWebView",
+            "kind": "undefined"
+          },
+          {
+            "name": "_UIWebViewDidReceiveMessageNotification",
+            "kind": "undefined"
+          }
+        ],
+        "uuid": "134cf0197f24387e8269a6e2ad9fdc8a",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 699520,
+          "bytes": 5552
+        },
+        "entitlement_keys": [
+          "SBStarkCapable",
+          "application-identifier",
+          "com.apple.CommCenter.fine-grained",
+          "com.apple.QuartzCore.global-capture",
+          "com.apple.TextInput.rdt.me",
+          "com.apple.UIKit.vends-view-services",
+          "com.apple.accounts.twitter.defaultaccess",
+          "com.apple.assertiond.app-state-monitor",
+          "com.apple.coremedia.allow-protected-content-playback",
+          "com.apple.itunesstored.private",
+          "com.apple.locationd.effective_bundle",
+          "com.apple.locationd.prompt_behavior",
+          "com.apple.managedconfiguration.profiled-access",
+          "com.apple.networkd.set_source_application",
+          "com.apple.private.accounts.bundleidspoofing",
+          "com.apple.private.allow-webviewcontroller",
+          "com.apple.private.in-app-payments",
+          "com.apple.private.network.socket-delegate",
+          "com.apple.private.tcc.allow",
+          "com.apple.private.webinspector.allow-remote-inspection",
+          "dynamic-codesigning",
+          "fairplay-client",
+          "keychain-access-groups",
+          "seatbelt-profiles"
+        ]
+      },
+      "url_hosts": [
+        "api.twitter.com",
+        "www.apple.com"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/Applications/AppleTV.app/AppleTV",
+      "bytes": 14664336,
+      "sha256": "7fdd41ded47a510a0482585822d5633fb4dd464d3a6ad927bb37ce9d93036dfc",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2195589,
+        "dependencies": [
+          "/System/Library/PrivateFrameworks/FamilyCircle.framework/FamilyCircle",
+          "/System/Library/PrivateFrameworks/AskPermission.framework/AskPermission",
+          "/System/Library/PrivateFrameworks/RTCReporting.framework/RTCReporting",
+          "/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet",
+          "/System/Library/PrivateFrameworks/AppleAccountUI.framework/AppleAccountUI",
+          "/System/Library/PrivateFrameworks/ITMLKit.framework/ITMLKit",
+          "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+          "/System/Library/PrivateFrameworks/FrontBoard.framework/FrontBoard",
+          "/System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer",
+          "/System/Library/PrivateFrameworks/FrontBoardServices.framework/FrontBoardServices",
+          "/usr/lib/libutil.dylib",
+          "/usr/lib/libMobileGestalt.dylib",
+          "/System/Library/PrivateFrameworks/AppleTVServices.framework/AppleTVServices",
+          "/System/Library/Frameworks/Accounts.framework/Accounts",
+          "/System/Library/Frameworks/MediaAccessibility.framework/MediaAccessibility",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/usr/lib/libstdc++.6.dylib",
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+          "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+          "/System/Library/PrivateFrameworks/CrashReporterSupport.framework/CrashReporterSupport",
+          "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+          "/System/Library/PrivateFrameworks/CoreTime.framework/CoreTime",
+          "/System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary",
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+          "/System/Library/PrivateFrameworks/iTunesStore.framework/iTunesStore",
+          "/System/Library/PrivateFrameworks/AccountSettings.framework/AccountSettings",
+          "/System/Library/PrivateFrameworks/AppleAccount.framework/AppleAccount",
+          "/System/Library/PrivateFrameworks/ApplePushService.framework/ApplePushService",
+          "/System/Library/PrivateFrameworks/ATVSlideshow.framework/ATVSlideshow",
+          "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+          "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+          "/System/Library/PrivateFrameworks/BluetoothManager.framework/BluetoothManager",
+          "/System/Library/PrivateFrameworks/Celestial.framework/Celestial",
+          "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+          "/System/Library/Frameworks/CoreData.framework/CoreData",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+          "/System/Library/Frameworks/CoreLocation.framework/CoreLocation",
+          "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+          "/System/Library/PrivateFrameworks/CoreMediaStream.framework/CoreMediaStream",
+          "/System/Library/Frameworks/CoreText.framework/CoreText",
+          "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+          "/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore",
+          "/System/Library/PrivateFrameworks/HomeSharing.framework/HomeSharing",
+          "/System/Library/PrivateFrameworks/iAdCore.framework/iAdCore",
+          "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+          "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+          "/System/Library/PrivateFrameworks/MediaControlReceiver.framework/MediaControlReceiver",
+          "/System/Library/PrivateFrameworks/MediaControlSender.framework/MediaControlSender",
+          "/System/Library/PrivateFrameworks/MediaRemote.framework/MediaRemote",
+          "/System/Library/Frameworks/MediaToolbox.framework/MediaToolbox",
+          "/System/Library/PrivateFrameworks/MobileActivation.framework/MobileActivation",
+          "/System/Library/PrivateFrameworks/MobileAsset.framework/MobileAsset",
+          "/System/Library/PrivateFrameworks/MobileBluetooth.framework/MobileBluetooth",
+          "/System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/MobileSoftwareUpdate",
+          "/System/Library/PrivateFrameworks/MobileWiFi.framework/MobileWiFi",
+          "/System/Library/PrivateFrameworks/MusicLibrary.framework/MusicLibrary",
+          "/System/Library/PrivateFrameworks/NetworkStatistics.framework/NetworkStatistics",
+          "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+          "/System/Library/PrivateFrameworks/Radio.framework/Radio",
+          "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+          "/System/Library/PrivateFrameworks/PersistentConnection.framework/PersistentConnection",
+          "/System/Library/PrivateFrameworks/StoreBookkeeper.framework/StoreBookkeeper",
+          "/System/Library/PrivateFrameworks/StoreServices.framework/StoreServices",
+          "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+          "/System/Library/PrivateFrameworks/YouTubeATV.framework/YouTubeATV",
+          "/usr/lib/libarchive.2.dylib",
+          "/usr/lib/libicucore.A.dylib",
+          "/usr/lib/liblockdown.dylib",
+          "/usr/lib/libsqlite3.dylib",
+          "/usr/lib/libz.1.dylib",
+          "/System/Library/Frameworks/StoreKit.framework/StoreKit",
+          "/System/Library/PrivateFrameworks/VoiceServices.framework/VoiceServices",
+          "/System/Library/PrivateFrameworks/TouchRemote.framework/TouchRemote",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libSystem.B.dylib"
+        ],
+        "symbol_table_entries": 4984,
+        "symbol_string_bytes": 265960,
+        "selected_symbols": [
+          {
+            "name": "_ATVJSEvaluateScript",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemDidPlayToEndTimeNotification",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemFailedToPlayToEndTimeErrorKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemFailedToPlayToEndTimeNotification",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemGaplessInfoDurationInFramesKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemGaplessInfoEncodingDelayInFramesKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemGaplessInfoEncodingDrainInFramesKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemGaplessInfoHeuristicInfoKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemGaplessInfoLastPacketsResyncKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemNewAccessLogEntryNotification",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemPlayabilityMetricsEstimatedTimeToLikelyToKeepUpKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemPlayabilityMetricsRawMeasuredBytesPerSecondKey",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemPlayabilityMetricsRemoteIPAddress",
+            "kind": "undefined"
+          },
+          {
+            "name": "_AVPlayerItemPlaybackStalledNotification",
+            "kind": "undefined"
+          },
+          {
+            "name": "_JSEvaluateScript",
+            "kind": "undefined"
+          },
+          {
+            "name": "_OBJC_CLASS_$_ATVDMAPBuffer",
+            "kind": "undefined"
+          }
+        ],
+        "uuid": "7b6481a8b2893ef8a4d1814283905f8d",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 14589856,
+          "bytes": 74480
+        },
+        "entitlement_keys": [
+          "abs-client",
+          "adi-client",
+          "allow-obliterate-device",
+          "allow-softwareupdated",
+          "aps-connection-initiate",
+          "com.apple.BTServer.programmaticPairing",
+          "com.apple.MobileAsset.SoftwareUpdate",
+          "com.apple.QuartzCore.displayable-context",
+          "com.apple.SystemConfiguration.SCDynamicStore-write-access",
+          "com.apple.SystemConfiguration.SCPreferences-write-access",
+          "com.apple.backboard.client",
+          "com.apple.coreduetd.allow",
+          "com.apple.coremedia.allow-mpeg4streaming",
+          "com.apple.coremedia.allow-protected-content-playback",
+          "com.apple.frontboard.launchapplications",
+          "com.apple.itunesstored.private",
+          "com.apple.locationd.authorizeapplications",
+          "com.apple.managedconfiguration.profiled-access",
+          "com.apple.multitasking.termination",
+          "com.apple.otacrashcopier.allowSubmitDiagnosticLogPathsWithIdentifier",
+          "com.apple.private.accounts.allaccounts",
+          "com.apple.private.allow-explicit-graphics-priority",
+          "com.apple.private.assets.change-daemon-config",
+          "com.apple.private.cecd.control",
+          "com.apple.private.cecd.observer",
+          "com.apple.private.hid.client.event-dispatch",
+          "com.apple.private.lockdown.finegrained-get",
+          "com.apple.private.lockdown.finegrained-set",
+          "com.apple.private.tcc.allow",
+          "com.apple.private.webinspector.allow-remote-inspection",
+          "com.apple.private.xpc.launchd.app-server",
+          "com.apple.timed",
+          "com.apple.tzlink.allow",
+          "com.apple.wifi.manager-access",
+          "fairplay-client",
+          "keychain-access-groups"
+        ]
+      },
+      "url_hosts": [
+        "a1.phobos.apple.com",
+        "a120.v.phobos.apple.com",
+        "accounts.google.com",
+        "api.flickr.com",
+        "appldnld.apple.com",
+        "basejumper.apple.com",
+        "client-api.itunes.apple.com",
+        "curl.haxx.se",
+        "farm",
+        "gdata.youtube.com",
+        "init.itunes.apple.com",
+        "ios.nccp.netflix.com",
+        "itunes.apple.com",
+        "localcontrol.netflix.com",
+        "mesu.apple.com",
+        "oauth.net",
+        "server.apple.com",
+        "wdg2.apple.com",
+        "www.apple.com",
+        "www.netflix.com",
+        "www.openssl.org",
+        "www.w3.org"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": true,
+        "BRTopShelf": true,
+        "ATVAppJavaScript": true,
+        "ATVAppViewController": true,
+        "isReadFromLocal": true,
+        "storeBag": false,
+        "gdata.youtube.com": true,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": true,
+        "HIDEvent": true,
+        "AVPlayer": true,
+        "AddSite": true,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/Applications/Family.app/Family",
+      "bytes": 34720,
+      "sha256": "40ffa53bf7d3f1b08b68f2e78837c0078504bb9c98e69d3a91b69e6e7fe5f40a",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libSystem.B.dylib"
+        ],
+        "symbol_table_entries": 20,
+        "symbol_string_bytes": 432,
+        "selected_symbols": [],
+        "uuid": "04067ba2c2b83602af2f4c44be4c8f82",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 34336,
+          "bytes": 384
+        },
+        "entitlement_keys": []
+      },
+      "url_hosts": [],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/Applications/ShareBear.app/ShareBear",
+      "bytes": 36160,
+      "sha256": "58f7ff5c8ad1e342a49534bd26c76942f09aadc09e6685cb09313bdfc874fd67",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+        ],
+        "symbol_table_entries": 34,
+        "symbol_string_bytes": 744,
+        "selected_symbols": [],
+        "uuid": "1f68cae1279d31c89c514c53f97a2a30",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 35408,
+          "bytes": 752
+        },
+        "entitlement_keys": [
+          "com.apple.security.exception.mach-lookup.global-name"
+        ]
+      },
+      "url_hosts": [
+        "www.apple.com"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/Applications/WhatsNew.app/WhatsNew",
+      "bytes": 56912,
+      "sha256": "8f7b5bb831d34cedd04f37e5398c11b3126025ec28e04fd7261a1994c649365d",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/System/Library/PrivateFrameworks/VoiceServices.framework/VoiceServices",
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+          "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+          "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+        ],
+        "symbol_table_entries": 94,
+        "symbol_string_bytes": 2136,
+        "selected_symbols": [
+          {
+            "name": "_OBJC_CLASS_$_UIWebView",
+            "kind": "undefined"
+          }
+        ],
+        "uuid": "ebfa37f564f53b68aaa981d0cb239dac",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 56432,
+          "bytes": 480
+        },
+        "entitlement_keys": []
+      },
+      "url_hosts": [],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": true,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/System/Library/Extensions/AppleTVIR.kext/Plugins/AppleTVIR.plugin/AppleTVIR",
+      "bytes": 77088,
+      "sha256": "aae6a69f721a7ffe4fffcc1c69cb09649616295b5347cba3df4b5f04ab01089b",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 8,
+        "flags": 133,
+        "dependencies": [
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/PrivateFrameworks/CoreUtils.framework/CoreUtils",
+          "/System/Library/PrivateFrameworks/CrashReporterSupport.framework/CrashReporterSupport",
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/usr/lib/libSystem.B.dylib"
+        ],
+        "symbol_table_entries": 165,
+        "symbol_string_bytes": 3168,
+        "selected_symbols": [],
+        "uuid": "f22fde109f853286a1c7f529da877dde",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 76496,
+          "bytes": 592
+        },
+        "entitlement_keys": []
+      },
+      "url_hosts": [],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": true,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/Support/profiled",
+      "bytes": 607664,
+      "sha256": "6e5000ee1194e066e89a80b3162dacc2a421c307f51f86f5763d23c3c8e48300",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/PrivateFrameworks/MobileWiFi.framework/MobileWiFi",
+          "/usr/lib/liblockdown.dylib",
+          "/usr/lib/libmis.dylib",
+          "/System/Library/PrivateFrameworks/MobileKeyBag.framework/MobileKeyBag",
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/usr/lib/libMobileGestalt.dylib",
+          "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+          "/System/Library/PrivateFrameworks/BackgroundTaskAgent.framework/BackgroundTaskAgent",
+          "/System/Library/PrivateFrameworks/CrashReporterSupport.framework/CrashReporterSupport",
+          "/System/Library/PrivateFrameworks/NanoRegistry.framework/NanoRegistry",
+          "/System/Library/PrivateFrameworks/DataMigration.framework/DataMigration",
+          "/System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary",
+          "/System/Library/PrivateFrameworks/PersistentConnection.framework/PersistentConnection",
+          "/System/Library/Frameworks/Accounts.framework/Accounts",
+          "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+          "/System/Library/PrivateFrameworks/AppleAccount.framework/AppleAccount",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+          "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+          "/System/Library/PrivateFrameworks/Message.framework/Message",
+          "/System/Library/PrivateFrameworks/Message.framework/MailServices/IMAP.framework/IMAP",
+          "/System/Library/PrivateFrameworks/Message.framework/MailServices/POP.framework/POP",
+          "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/System/Library/Frameworks/CoreTelephony.framework/CoreTelephony",
+          "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libSystem.B.dylib"
+        ],
+        "symbol_table_entries": 866,
+        "symbol_string_bytes": 24424,
+        "selected_symbols": [
+          {
+            "name": "_MCBundleIDToContainingBundleIDMap",
+            "kind": "undefined"
+          },
+          {
+            "name": "_MCFeatureYouTubeAllowed",
+            "kind": "undefined"
+          },
+          {
+            "name": "_MCMDMAppManagementFilePath",
+            "kind": "undefined"
+          }
+        ],
+        "uuid": "d548fd6aecf23348b92164400897d329",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 601648,
+          "bytes": 6016
+        },
+        "entitlement_keys": [
+          "aps-connection-initiate",
+          "com.apple.CommCenter.fine-grained",
+          "com.apple.SystemConfiguration.SCDynamicStore-write-access",
+          "com.apple.SystemConfiguration.SCPreferences-write-access",
+          "com.apple.accounts.connectbeforemigrationdidfinish",
+          "com.apple.aosnotification.aosnotifyd-access",
+          "com.apple.frontboard.launchapplications",
+          "com.apple.itunesstored.lookup",
+          "com.apple.itunesstored.private",
+          "com.apple.keystore.auth-token",
+          "com.apple.keystore.device",
+          "com.apple.keystore.lockassertion",
+          "com.apple.managedconfiguration.mdmd-access",
+          "com.apple.managedconfiguration.profiled-access",
+          "com.apple.networkd.set_account_identifier",
+          "com.apple.private.accounts.allaccounts",
+          "com.apple.private.bmk.allow",
+          "com.apple.private.lockdown.finegrained-get",
+          "com.apple.private.lockdown.finegrained-set",
+          "com.apple.private.network.socket-delegate",
+          "com.apple.private.networkextension.configuration",
+          "com.apple.private.tcc.allow",
+          "com.apple.springboard.opensensitiveurl",
+          "com.apple.springboard.openurlswhenlocked",
+          "com.apple.wifi.manager-access",
+          "keychain-access-groups",
+          "modify-anchor-certificates"
+        ]
+      },
+      "url_hosts": [
+        "www.apple.com"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/usr/lib/dyld",
+      "bytes": 222224,
+      "sha256": "52ff58c3eb2c0d63eb440b1ea453e81dc3bf516f2910c3fa6dfb4d78e95587fb",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 7,
+        "flags": 133,
+        "dependencies": [],
+        "symbol_table_entries": 986,
+        "symbol_string_bytes": 37096,
+        "selected_symbols": [
+          {
+            "name": "__ZN4dyld14addMappedRangeEP11ImageLoadermm",
+            "kind": "defined"
+          },
+          {
+            "name": "__ZN4dyld15findMappedRangeEm",
+            "kind": "defined"
+          },
+          {
+            "name": "__ZN4dyld19removedMappedRangesEP11ImageLoader",
+            "kind": "defined"
+          }
+        ],
+        "uuid": "5784795b4bd43222b72f4fd81972bcfa",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 220976,
+          "bytes": 1248
+        },
+        "entitlement_keys": []
+      },
+      "url_hosts": [],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/usr/libexec/lockdownd",
+      "bytes": 571264,
+      "sha256": "7873954ff2d286cf984e2a70232f9da489a53f2ee324745290b1231a2d8bac4a",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/PrivateFrameworks/FindMyDevice.framework/FindMyDevice",
+          "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+          "/System/Library/PrivateFrameworks/MobileActivation.framework/MobileActivation",
+          "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+          "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/usr/lib/libz.1.dylib",
+          "/System/Library/PrivateFrameworks/ServiceManagement.framework/ServiceManagement",
+          "/System/Library/PrivateFrameworks/SoftwareBehaviorServices.framework/SoftwareBehaviorServices",
+          "/usr/lib/libMobileCheckpoint.dylib",
+          "/usr/lib/liblockdown.dylib",
+          "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+          "/usr/lib/libMobileGestalt.dylib",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+          "/System/Library/PrivateFrameworks/Bom.framework/Bom",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/System/Library/PrivateFrameworks/MobileWiFi.framework/MobileWiFi",
+          "/System/Library/PrivateFrameworks/MobileInstallation.framework/MobileInstallation",
+          "/System/Library/PrivateFrameworks/MobileKeyBag.framework/MobileKeyBag",
+          "/System/Library/PrivateFrameworks/CoreTime.framework/CoreTime",
+          "/usr/lib/libobjc.A.dylib",
+          "/usr/lib/libMobileGestaltExtensions.dylib",
+          "/usr/lib/libSystem.B.dylib"
+        ],
+        "symbol_table_entries": 533,
+        "symbol_string_bytes": 11376,
+        "selected_symbols": [],
+        "uuid": "ffe278454fd33be4b6198be11842d8b8",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 566768,
+          "bytes": 4496
+        },
+        "entitlement_keys": [
+          "application-identifier",
+          "com.apple.CommCenter.fine-grained",
+          "com.apple.SystemConfiguration.SCDynamicStore-write-access",
+          "com.apple.aosnotification.aosnotifyd-access",
+          "com.apple.itunesstored.private",
+          "com.apple.keystore.escrow.create",
+          "com.apple.managedconfiguration.profiled-access",
+          "com.apple.private.MobileGestalt.AllowedProtectedKeys",
+          "com.apple.private.lockbot",
+          "com.apple.private.mobileinstall.allowedSPI",
+          "com.apple.private.webinspector.allow-remote-inspection",
+          "com.apple.security.network.client",
+          "com.apple.security.network.server",
+          "com.apple.timed",
+          "com.apple.wifi.manager-access",
+          "fairplay-client",
+          "keychain-access-groups"
+        ]
+      },
+      "url_hosts": [
+        "www.apple.com"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/usr/sbin/fairplayd.T1",
+      "bytes": 12302976,
+      "sha256": "3ecbc4828d93d31d9e912c8d9ae292eb4b3cb6fb8762a7c3f4398ef574dac3bd",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/usr/lib/libMobileGestalt.dylib",
+          "/usr/lib/libbsm.0.dylib",
+          "/usr/lib/libSystem.B.dylib"
+        ],
+        "symbol_table_entries": 105,
+        "symbol_string_bytes": 1796,
+        "selected_symbols": [],
+        "uuid": "1fcb1bce731a361ebaad1e91fb88d9cb",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 12242624,
+          "bytes": 60352
+        },
+        "entitlement_keys": [
+          "adi-client",
+          "application-identifier"
+        ]
+      },
+      "url_hosts": [
+        "crl.apple.com",
+        "www.apple.com"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/usr/sbin/mDNSResponder",
+      "bytes": 623504,
+      "sha256": "277bbf7ef0cac2d521ce96e95d6d1805af47c6d43f7c021cd726394ddcd519d1",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2097285,
+        "dependencies": [
+          "/System/Library/PrivateFrameworks/DeviceToDeviceManager.framework/DeviceToDeviceManager",
+          "/usr/lib/libMobileGestalt.dylib",
+          "/usr/lib/libcupolicy.dylib",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/usr/lib/libxml2.2.dylib",
+          "/usr/lib/libSystem.B.dylib"
+        ],
+        "symbol_table_entries": 1394,
+        "symbol_string_bytes": 30124,
+        "selected_symbols": [],
+        "uuid": "2efe0d33c997308da3734ab396b191cc",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 619216,
+          "bytes": 4288
+        },
+        "entitlement_keys": [
+          "com.apple.SystemConfiguration.SCDynamicStore-write-access",
+          "com.apple.SystemConfiguration.trailing-edge-agent",
+          "com.apple.networkd.cellular_blocked.notify",
+          "com.apple.private.SCNetworkConnection-proxy-user",
+          "com.apple.private.necp.match",
+          "com.apple.private.network.awdl.restricted",
+          "com.apple.private.network.reserved-port",
+          "com.apple.private.network.socket-delegate",
+          "com.apple.private.snhelper",
+          "com.apple.security.network.client",
+          "com.apple.security.network.server",
+          "com.apple.telephony.cupolicy-monitor-access",
+          "com.apple.wifi.manager-access"
+        ]
+      },
+      "url_hosts": [
+        "data.iana.org",
+        "schemas.xmlsoap.org",
+        "www.apple.com",
+        "www.dns-sd.org"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    },
+    {
+      "path": "/usr/sbin/mediaserverd",
+      "bytes": 189056,
+      "sha256": "07692d31f6cf7aca2a9ddc18360a8761073bbcd115ab42f7e6d8fb9fb43cf7a0",
+      "macho": {
+        "cpu_type": 12,
+        "cpu_subtype": 9,
+        "architecture": "armv7",
+        "file_type": 2,
+        "flags": 2162821,
+        "dependencies": [
+          "/System/Library/Frameworks/MediaToolbox.framework/MediaToolbox",
+          "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/System/Library/Frameworks/CoreMotion.framework/CoreMotion",
+          "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+          "/System/Library/Frameworks/CoreAudio.framework/CoreAudio",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+          "/usr/lib/libbsm.0.dylib",
+          "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/System/Library/PrivateFrameworks/AssetsLibraryServices.framework/AssetsLibraryServices",
+          "/usr/lib/libc++.1.dylib",
+          "/usr/lib/libSystem.B.dylib",
+          "/usr/lib/libobjc.A.dylib"
+        ],
+        "symbol_table_entries": 268,
+        "symbol_string_bytes": 5944,
+        "selected_symbols": [],
+        "uuid": "b1b80342de783188a5a1bc5b5a78d164",
+        "minimum_ios": "8.4.0",
+        "sdk_ios": "8.4.0",
+        "code_signature": {
+          "offset": 185040,
+          "bytes": 4016
+        },
+        "entitlement_keys": [
+          "application-identifier",
+          "checklessPersistentURLTranslation",
+          "com.apple.CommCenter.fine-grained",
+          "com.apple.backboardd.launchapplications",
+          "com.apple.backboardd.virtualDisplay",
+          "com.apple.coreaudio.register-internal-aus",
+          "com.apple.coreduetd.allow",
+          "com.apple.iaptransportd.clientport",
+          "com.apple.itunesstored.private",
+          "com.apple.multitasking.unlimitedassertions",
+          "com.apple.networkd.set_source_application",
+          "com.apple.private.allow-explicit-graphics-priority",
+          "com.apple.private.allow-external-storage",
+          "com.apple.private.assets.accessible-asset-types",
+          "com.apple.private.carkit",
+          "com.apple.private.ids.messaging",
+          "com.apple.private.ids.self-session",
+          "com.apple.private.imcore.imremoteurlconnection",
+          "com.apple.private.kernel.clpc-alt-control",
+          "com.apple.private.kernel.override-cpumon",
+          "com.apple.private.necp.match",
+          "com.apple.private.network.interface-control",
+          "com.apple.private.network.socket-delegate",
+          "com.apple.private.nlcd-control",
+          "com.apple.private.tcc.allow",
+          "com.apple.private.tcc.manager",
+          "com.apple.security.network.client",
+          "com.apple.security.network.server",
+          "com.apple.springboard.thermalWarningSuppression",
+          "com.apple.voicetrigger.voicetriggerservice",
+          "com.apple.wifi.manager-access",
+          "com.apple.wlan.authentication",
+          "fairplay-client",
+          "keychain-access-groups",
+          "lskdd-client",
+          "seatbelt-profiles",
+          "secure-key-vault-client"
+        ]
+      },
+      "url_hosts": [
+        "bbc.com",
+        "www.apple.com"
+      ],
+      "evidence_strings_case_sensitive": {
+        "BRApplication": false,
+        "BRTopShelf": false,
+        "ATVAppJavaScript": false,
+        "ATVAppViewController": false,
+        "isReadFromLocal": false,
+        "storeBag": false,
+        "gdata.youtube.com": false,
+        "youtubei": false,
+        "ytimg": false,
+        "DACP": false,
+        "HIDEvent": false,
+        "AVPlayer": false,
+        "AddSite": false,
+        "site.plist": false
+      }
+    }
+  ],
+  "caches": [
+    {
+      "path": "/System/Library/Caches/com.apple.dyld/dyld_shared_cache_armv7",
+      "sha256": "518b87ad3470fbd20462f6255cd6ab537d7b5739d851ffd7993dabf1c5710fc7",
+      "bytes": 347785810,
+      "images": [
+        {
+          "path": "/System/Library/Extensions/IMGSGX543GLDriver.bundle/IMGSGX543GLDriver",
+          "cache_offset": 1675264,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/System/Library/Frameworks/OpenGLES.framework/libCoreFSCache.dylib",
+              "/System/Library/PrivateFrameworks/IOAccelerator.framework/IOAccelerator",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/Frameworks/OpenGLES.framework/libGLImage.dylib",
+              "/System/Library/Frameworks/OpenGLES.framework/libGLProgrammability.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/PrivateFrameworks/GPUSupport.framework/libGPUSupportMercury.dylib",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/usr/lib/libobjc.A.dylib"
+            ],
+            "cache_text": {
+              "bytes": 1134592,
+              "sha256": "486c49b672dd70dbc9393b6a4cabad6df1303ee455716e6447c29db7b036d0f4"
+            },
+            "install_name": "/System/Library/Extensions/IMGSGX543GLDriver.bundle/IMGSGX543GLDriver",
+            "symbol_table_entries": 2567,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [],
+            "uuid": "ab7c5b50aa353d3488cb169d7b24f576",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+          "cache_offset": 2854912,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2181038261,
+            "dependencies": [
+              "/System/Library/Frameworks/AVFoundation.framework/libAVFAudio.dylib",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/MediaToolbox.framework/MediaToolbox",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/Frameworks/VideoToolbox.framework/VideoToolbox",
+              "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+              "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+              "/System/Library/PrivateFrameworks/Celestial.framework/Celestial",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+              "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+              "/System/Library/PrivateFrameworks/AssetsLibraryServices.framework/AssetsLibraryServices",
+              "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/System/Library/PrivateFrameworks/Quagga.framework/Quagga",
+              "/System/Library/PrivateFrameworks/TCC.framework/TCC",
+              "/usr/lib/libSystem.B.dylib",
+              "/usr/lib/libobjc.A.dylib"
+            ],
+            "cache_text": {
+              "bytes": 1499136,
+              "sha256": "fb3da8f20b0e712bdcf95a8669971b79599c5268636fc8dff940063cb33f9482"
+            },
+            "install_name": "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+            "symbol_table_entries": 12592,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_AVAssetExportPresetYouTube",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVAssetExportPresetYouTubeHD",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVAssetExportPresetYouTube_16x9",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemAudibleDRMInfoGroupID",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemBecameCurrentNotification",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemDidPlayToEndTimeNotification",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemFailedToPlayToEndTimeErrorKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemFailedToPlayToEndTimeNotification",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemGaplessInfoDurationInFramesKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemGaplessInfoEncodingDelayInFramesKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemGaplessInfoEncodingDrainInFramesKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemGaplessInfoHeuristicInfoKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemGaplessInfoLastPacketsResyncKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemLegibleOutputTextStylingResolutionDefault",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemLegibleOutputTextStylingResolutionSourceAndRulesOnly",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemNewAccessLogEntryNotification",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "93fa451eb19d352792b763e2b89ae697",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+          "cache_offset": 19263488,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182152373,
+            "dependencies": [
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/usr/lib/libsqlite3.dylib",
+              "/usr/lib/libz.1.dylib",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libxml2.2.dylib",
+              "/usr/lib/libicucore.A.dylib",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 1638400,
+              "sha256": "d2edfec258afc9642df40edeed4a83852c08d1236356f326f49c6687adcce3ab"
+            },
+            "install_name": "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+            "symbol_table_entries": 12181,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_SSLSetProtocolVersionMax",
+                "kind": "undefined"
+              },
+              {
+                "name": "_SSLSetProtocolVersionMin",
+                "kind": "undefined"
+              }
+            ],
+            "uuid": "abad3f24833138f59f9dc0fb36c98487",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "cache_offset": 24244224,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/usr/lib/libicucore.A.dylib",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libz.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 3358720,
+              "sha256": "9c6a3ced664f744d32dcd8fab525e6f98ddbe0dc79ea986626250d90d753fd3f"
+            },
+            "install_name": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+            "symbol_table_entries": 7361,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [],
+            "uuid": "27e0318c286c3a39a5bd1c041ae9b9ae",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+          "cache_offset": 32944128,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/System/Library/PrivateFrameworks/UserFS.framework/UserFS",
+              "/usr/lib/libz.1.dylib",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+              "/usr/lib/libbsm.0.dylib",
+              "/System/Library/PrivateFrameworks/CrashReporterSupport.framework/CrashReporterSupport",
+              "/System/Library/Frameworks/CoreAudio.framework/CoreAudio",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+              "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/PrivateFrameworks/PowerLog.framework/PowerLog",
+              "/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet",
+              "/usr/lib/libSystem.B.dylib",
+              "/usr/lib/libobjc.A.dylib"
+            ],
+            "cache_text": {
+              "bytes": 651264,
+              "sha256": "2acaa37af6a1a53d066e7586515b96e9162d4dd62e6258fc1bfe0d6dd86d152b"
+            },
+            "install_name": "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+            "symbol_table_entries": 5756,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [],
+            "uuid": "28e166fc3bd2357cbeaf218536b61903",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore",
+          "cache_offset": 42692608,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182152373,
+            "dependencies": [
+              "/usr/lib/libobjc.A.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libicucore.A.dylib",
+              "/usr/lib/libz.1.dylib",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 3452928,
+              "sha256": "bfae9d1cfb258ff234b20c2a04fdf5910a59a73ec6c1b2fc63df0e16639dcb2d"
+            },
+            "install_name": "/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore",
+            "symbol_table_entries": 9676,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_JSEvaluateScript",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "1a2e2b38202f3905aa93160453abbe94",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/MediaToolbox.framework/MediaToolbox",
+          "cache_offset": 51392512,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182152373,
+            "dependencies": [
+              "/System/Library/Frameworks/MediaAccessibility.framework/MediaAccessibility",
+              "/System/Library/PrivateFrameworks/MobileWiFi.framework/MobileWiFi",
+              "/System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary",
+              "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+              "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/PrivateFrameworks/IOSurfaceAccelerator.framework/IOSurfaceAccelerator",
+              "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+              "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/System/Library/PrivateFrameworks/NetworkStatistics.framework/NetworkStatistics",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+              "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+              "/System/Library/Frameworks/VideoToolbox.framework/VideoToolbox",
+              "/usr/lib/libobjc.A.dylib",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+              "/System/Library/PrivateFrameworks/CrashReporterSupport.framework/CrashReporterSupport",
+              "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+              "/System/Library/Frameworks/CoreAudio.framework/CoreAudio",
+              "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/IOMobileFramebuffer",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/Frameworks/OpenGLES.framework/OpenGLES",
+              "/System/Library/Frameworks/CoreText.framework/CoreText",
+              "/System/Library/PrivateFrameworks/MediaControlSender.framework/MediaControlSender",
+              "/System/Library/PrivateFrameworks/StoreServices.framework/StoreServices",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/System/Library/PrivateFrameworks/CoreAUC.framework/CoreAUC",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 3538944,
+              "sha256": "1399bd55cc154460482ce486b4dfd261a0f8e51b3f4e5bde9a70d64f612db9b5"
+            },
+            "install_name": "/System/Library/Frameworks/MediaToolbox.framework/MediaToolbox",
+            "symbol_table_entries": 14494,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_VTDecompressionSessionCanAcceptFormatDescription",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionCopyBlackPixelBuffer",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionCreate",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionCreateWithOptions",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionDecodeFrame",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionFinishDelayedFrames",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionGetMinAndMaxOutputPresentationTimeStampOfFramesBeingDecoded",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionInvalidate",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionServerStart",
+                "kind": "undefined"
+              },
+              {
+                "name": "_VTDecompressionSessionWaitForAsynchronousFrames",
+                "kind": "undefined"
+              },
+              {
+                "name": "_kFigPlaybackItemProperty_DataYouTubeID",
+                "kind": "defined"
+              },
+              {
+                "name": "_kVTDecompressionSessionNotification_FrameDecodeCompleted",
+                "kind": "undefined"
+              },
+              {
+                "name": "_kVTDecompressionSessionOption_AllowClientProcessDecode",
+                "kind": "undefined"
+              },
+              {
+                "name": "_kVTDecompressionSessionOption_SharePixelBufferPool",
+                "kind": "undefined"
+              }
+            ],
+            "uuid": "b04aa489b38a3a3491e3cb36aebfbac5",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/Security.framework/Security",
+          "cache_offset": 74919936,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/usr/lib/libMobileGestalt.dylib",
+              "/usr/lib/libbsm.0.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 319488,
+              "sha256": "576bdbdb49d783665d0bb4211ac4e029fc104f17e7251f2697a28ccb22cff35f"
+            },
+            "install_name": "/System/Library/Frameworks/Security.framework/Security",
+            "symbol_table_entries": 2547,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_SSLSetProtocolVersionMax",
+                "kind": "defined"
+              },
+              {
+                "name": "_SSLSetProtocolVersionMin",
+                "kind": "defined"
+              },
+              {
+                "name": "__SSLSetProtocolVersion",
+                "kind": "defined"
+              },
+              {
+                "name": "__SSLSetProtocolVersionEnabled",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "9001c79e2b3a3f27b20a1dcc04df6993",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/VideoToolbox.framework/VideoToolbox",
+          "cache_offset": 85946368,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182152373,
+            "dependencies": [
+              "/System/Library/Frameworks/Accelerate.framework/Accelerate",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/PrivateFrameworks/IOSurfaceAccelerator.framework/IOSurfaceAccelerator",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 425984,
+              "sha256": "3f3d99e9afa9397803d2f7fc44dddfb40e3adf1ff0e7162112c339c80ffbb1d8"
+            },
+            "install_name": "/System/Library/Frameworks/VideoToolbox.framework/VideoToolbox",
+            "symbol_table_entries": 2137,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_VTDecompressionSessionCanAcceptFormatDescription",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionCopyBlackPixelBuffer",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionCopyProperty",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionCopySerializableProperties",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionCopySupportedPropertyDictionary",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionCreate",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionCreateWithOptions",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionDecodeFrame",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionFinishDelayedFrames",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionGetMinAndMaxOutputPresentationTimeStampOfFramesBeingDecoded",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionGetMinOutputPresentationTimeStampOfFramesBeingDecoded",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionGetTypeID",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionInvalidate",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionRemoteCallbackServer_vtdecompressionsessioncallback_subsystem",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionRemoteServer_vtdecompressionsession_subsystem",
+                "kind": "defined"
+              },
+              {
+                "name": "_VTDecompressionSessionServerStart",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "20b66609c4fe3e85ba58a0bf5d923271",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/Frameworks/WebKit.framework/WebKit",
+          "cache_offset": 86372352,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2181103797,
+            "dependencies": [
+              "/usr/lib/libobjc.A.dylib",
+              "/System/Library/PrivateFrameworks/AssertionServices.framework/AssertionServices",
+              "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/PrivateFrameworks/CorePDF.framework/CorePDF",
+              "/System/Library/Frameworks/CoreText.framework/CoreText",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+              "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/OpenGLES.framework/OpenGLES",
+              "/System/Library/PrivateFrameworks/MobileAsset.framework/MobileAsset",
+              "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/usr/lib/libassertion_extension.dylib",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/PrivateFrameworks/WebKitLegacy.framework/WebKitLegacy",
+              "/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore",
+              "/usr/lib/libicucore.A.dylib",
+              "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/PrivateFrameworks/WebCore.framework/WebCore",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 2019328,
+              "sha256": "1a499542c1e4f51f15676da7680347ac7b354adb7091189cad16e267ee0e468e"
+            },
+            "install_name": "/System/Library/Frameworks/WebKit.framework/WebKit",
+            "symbol_table_entries": 18904,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_OBJC_CLASS_$_WKWebView",
+                "kind": "defined"
+              },
+              {
+                "name": "_OBJC_CLASS_$_WKWebViewConfiguration",
+                "kind": "defined"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_WKWebView",
+                "kind": "defined"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_WKWebViewConfiguration",
+                "kind": "defined"
+              },
+              {
+                "name": "_WKBundleFrameCallShouldCloseOnWebView",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "b2d77bf95623350581915bcbb680b0ad",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver",
+          "cache_offset": 93593600,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/System/Library/PrivateFrameworks/Celestial.framework/Celestial",
+              "/usr/lib/liblockdown.dylib",
+              "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+              "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/System/Library/PrivateFrameworks/WirelessProximity.framework/WirelessProximity",
+              "/System/Library/PrivateFrameworks/CoreTime.framework/CoreTime",
+              "/System/Library/PrivateFrameworks/MobileActivation.framework/MobileActivation",
+              "/System/Library/PrivateFrameworks/AirPlaySupport.framework/AirPlaySupport",
+              "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+              "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+              "/System/Library/Frameworks/CoreAudio.framework/CoreAudio",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+              "/System/Library/Frameworks/CoreText.framework/CoreText",
+              "/System/Library/PrivateFrameworks/CoreUtils.framework/CoreUtils",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/PrivateFrameworks/MediaControlSender.framework/MediaControlSender",
+              "/System/Library/Frameworks/MediaToolbox.framework/MediaToolbox",
+              "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+              "/usr/lib/libSystem.B.dylib",
+              "/usr/lib/libobjc.A.dylib"
+            ],
+            "cache_text": {
+              "bytes": 983040,
+              "sha256": "8357681b72dc349c4110d69d1c192dc1479c2e0ff3df53d61a85bc4d9a22fa96"
+            },
+            "install_name": "/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver",
+            "symbol_table_entries": 1427,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_DMAPContentBlock_GetNextChunk",
+                "kind": "undefined"
+              }
+            ],
+            "uuid": "26c94bbb0e9a3555a837848d987531b0",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/PrivateFrameworks/AirPlaySupport.framework/AirPlaySupport",
+          "cache_offset": 94576640,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/usr/lib/libMobileGestalt.dylib",
+              "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+              "/System/Library/Frameworks/CoreAudio.framework/CoreAudio",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+              "/System/Library/PrivateFrameworks/CoreUtils.framework/CoreUtils",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libSystem.B.dylib",
+              "/usr/lib/libobjc.A.dylib"
+            ],
+            "cache_text": {
+              "bytes": 16384,
+              "sha256": "2999d0de897b03b4f026fbd11665910b9ad2d6f081a4862a95e53b2abe4afacb"
+            },
+            "install_name": "/System/Library/PrivateFrameworks/AirPlaySupport.framework/AirPlaySupport",
+            "symbol_table_entries": 130,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [],
+            "uuid": "95aa928395f33a88bf75688c1a424144",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/PrivateFrameworks/AppleTVServices.framework/AppleTVServices",
+          "cache_offset": 96600064,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/System/Library/PrivateFrameworks/MobileWiFi.framework/MobileWiFi",
+              "/System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/MobileAccessoryUpdater",
+              "/System/Library/PrivateFrameworks/AskPermission.framework/AskPermission",
+              "/System/Library/PrivateFrameworks/FamilyCircle.framework/FamilyCircle",
+              "/System/Library/PrivateFrameworks/FrontBoardServices.framework/FrontBoardServices",
+              "/System/Library/Frameworks/Accounts.framework/Accounts",
+              "/System/Library/PrivateFrameworks/AppleAccount.framework/AppleAccount",
+              "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+              "/usr/lib/libsqlite3.dylib",
+              "/System/Library/PrivateFrameworks/StoreBookkeeper.framework/StoreBookkeeper",
+              "/System/Library/PrivateFrameworks/Radio.framework/Radio",
+              "/System/Library/PrivateFrameworks/HomeSharing.framework/HomeSharing",
+              "/System/Library/PrivateFrameworks/ApplePushService.framework/ApplePushService",
+              "/System/Library/PrivateFrameworks/MusicLibrary.framework/MusicLibrary",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/PrivateFrameworks/CoreTime.framework/CoreTime",
+              "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+              "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+              "/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices",
+              "/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore",
+              "/usr/lib/libxslt.1.dylib",
+              "/usr/lib/libxml2.2.dylib",
+              "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+              "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+              "/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/Frameworks/CoreBluetooth.framework/CoreBluetooth",
+              "/System/Library/Frameworks/AVFoundation.framework/AVFoundation",
+              "/System/Library/Frameworks/MediaAccessibility.framework/MediaAccessibility",
+              "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+              "/System/Library/Frameworks/UIKit.framework/UIKit",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/PrivateFrameworks/StoreServices.framework/StoreServices",
+              "/System/Library/Frameworks/CoreMedia.framework/CoreMedia",
+              "/System/Library/PrivateFrameworks/DAAPKit.framework/DAAPKit",
+              "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+              "/System/Library/PrivateFrameworks/iTunesStore.framework/iTunesStore",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/usr/lib/libz.1.dylib",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+            ],
+            "cache_text": {
+              "bytes": 1556480,
+              "sha256": "f0803f8a4e19244ff3e884c140ae1d9a181043f83dc8e7973d8f653f2e30b086"
+            },
+            "install_name": "/System/Library/PrivateFrameworks/AppleTVServices.framework/AppleTVServices",
+            "symbol_table_entries": 8476,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_ATVJSEvaluateScript",
+                "kind": "defined"
+              },
+              {
+                "name": "_AVPlayerItemDidPlayToEndTimeNotification",
+                "kind": "undefined"
+              },
+              {
+                "name": "_AVPlayerItemNewAccessLogEntryNotification",
+                "kind": "undefined"
+              },
+              {
+                "name": "_AVPlayerItemNewErrorLogEntryNotification",
+                "kind": "undefined"
+              },
+              {
+                "name": "_AVPlayerItemPlayabilityMetricsEstimatedTimeToLikelyToKeepUpKey",
+                "kind": "undefined"
+              },
+              {
+                "name": "_AVPlayerItemPlaybackStalledNotification",
+                "kind": "undefined"
+              },
+              {
+                "name": "_JSEvaluateScript",
+                "kind": "undefined"
+              },
+              {
+                "name": "_OBJC_CLASS_$_ATVDMAPBuffer",
+                "kind": "defined"
+              },
+              {
+                "name": "_OBJC_CLASS_$_ATVDMAPResponse",
+                "kind": "defined"
+              },
+              {
+                "name": "_OBJC_CLASS_$_AVPlayerItem",
+                "kind": "undefined"
+              },
+              {
+                "name": "_OBJC_CLASS_$_AVPlayerLayer",
+                "kind": "undefined"
+              },
+              {
+                "name": "_OBJC_CLASS_$_AVPlayerMediaSelectionCriteria",
+                "kind": "undefined"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_ATVDMAPBuffer",
+                "kind": "defined"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_ATVDMAPResponse",
+                "kind": "defined"
+              },
+              {
+                "name": "_OBJC_METACLASS_$_AVPlayerItem",
+                "kind": "undefined"
+              },
+              {
+                "name": "___AVPlayerItemTimedEventRegionsKVOContext",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "3ad591e5a33a30af9c2eb4677cf5f416",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/PrivateFrameworks/AppleVXD375Framework.framework/AppleVXD375Framework",
+          "cache_offset": 98156544,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182152373,
+            "dependencies": [
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 77824,
+              "sha256": "9047bea37f430bb845519542e3f22241858c88914d0e475c25b67c3a5085455e"
+            },
+            "install_name": "/System/Library/PrivateFrameworks/AppleVXD375Framework.framework/AppleVXD375Framework",
+            "symbol_table_entries": 444,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [],
+            "uuid": "0369fd3277803b88959d9fb74a02170c",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/PrivateFrameworks/AppleVXD390Framework.framework/AppleVXD390Framework",
+          "cache_offset": 98234368,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182152373,
+            "dependencies": [
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/PrivateFrameworks/IOSurface.framework/IOSurface",
+              "/System/Library/Frameworks/CoreVideo.framework/CoreVideo",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 77824,
+              "sha256": "6fbc0e43bc1471f28ea4ab3c75cade7b868110ac13d6afec95233fdba7b18f3a"
+            },
+            "install_name": "/System/Library/PrivateFrameworks/AppleVXD390Framework.framework/AppleVXD390Framework",
+            "symbol_table_entries": 456,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [],
+            "uuid": "87837a74803e3644befcf375cf3b9a2b",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+          "cache_offset": 142790656,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/usr/lib/liblockdown.dylib",
+              "/usr/lib/libmis.dylib",
+              "/System/Library/PrivateFrameworks/MobileKeyBag.framework/MobileKeyBag",
+              "/System/Library/PrivateFrameworks/Netrb.framework/Netrb",
+              "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+              "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+              "/System/Library/Frameworks/Accounts.framework/Accounts",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices",
+              "/System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices",
+              "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+              "/System/Library/PrivateFrameworks/PersistentConnection.framework/PersistentConnection",
+              "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+              "/System/Library/PrivateFrameworks/DataMigration.framework/DataMigration",
+              "/System/Library/Frameworks/CoreTelephony.framework/CoreTelephony",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 667648,
+              "sha256": "9095221d643c1e3fc240f839ac38126ab12086dab467c0675a82639c0bc1235d"
+            },
+            "install_name": "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration",
+            "symbol_table_entries": 4343,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_MCBundleIDToContainingBundleIDMap",
+                "kind": "defined"
+              },
+              {
+                "name": "_MCFeatureYouTubeAllowed",
+                "kind": "defined"
+              },
+              {
+                "name": "_MCMDMAppManagementFilePath",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "aad8d085cf7a3d81966222ff66e6305d",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/System/Library/PrivateFrameworks/YouTubeATV.framework/YouTubeATV",
+          "cache_offset": 195444736,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/usr/lib/liblockdown.dylib",
+              "/usr/lib/libMobileGestalt.dylib",
+              "/System/Library/Frameworks/ImageIO.framework/ImageIO",
+              "/System/Library/PrivateFrameworks/Celestial.framework/Celestial",
+              "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+              "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+              "/System/Library/Frameworks/Foundation.framework/Foundation",
+              "/usr/lib/libobjc.A.dylib",
+              "/usr/lib/libsqlite3.dylib",
+              "/usr/lib/libxml2.2.dylib",
+              "/System/Library/Frameworks/Security.framework/Security",
+              "/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration",
+              "/System/Library/Frameworks/WebKit.framework/WebKit",
+              "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+              "/System/Library/PrivateFrameworks/AppSupport.framework/AppSupport",
+              "/System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 110592,
+              "sha256": "f67c4ef59c46179571ba78ba0af4064d327025429e5b3bd35da6a93ebde572e9"
+            },
+            "install_name": "/System/Library/PrivateFrameworks/YouTubeATV.framework/YouTubeATV",
+            "symbol_table_entries": 959,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [
+              {
+                "name": "_OBJC_IVAR_$_YTAccountAuthenticator._accountYouTubeName",
+                "kind": "defined"
+              },
+              {
+                "name": "_YouTubeAcceptLanguage",
+                "kind": "defined"
+              },
+              {
+                "name": "_YouTubeAccountKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_YouTubeInitWebServiceConfig",
+                "kind": "defined"
+              },
+              {
+                "name": "_YouTubeKeychainServiceKey",
+                "kind": "defined"
+              },
+              {
+                "name": "_YouTubeLocalizableStringsBundle",
+                "kind": "defined"
+              },
+              {
+                "name": "_YouTubePlatformName",
+                "kind": "defined"
+              },
+              {
+                "name": "_YouTubeUserAgent",
+                "kind": "defined"
+              },
+              {
+                "name": "_kRUIYTYouTubeNameKey",
+                "kind": "defined"
+              }
+            ],
+            "uuid": "d03d963181f3367784f48c3c462d433a",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        },
+        {
+          "path": "/usr/lib/libobjc.A.dylib",
+          "cache_offset": 217448448,
+          "macho": {
+            "cpu_type": 12,
+            "cpu_subtype": 9,
+            "architecture": "armv7",
+            "file_type": 6,
+            "flags": 2182086837,
+            "dependencies": [
+              "/usr/lib/libc++abi.dylib",
+              "/usr/lib/libc++.1.dylib",
+              "/usr/lib/libSystem.B.dylib"
+            ],
+            "cache_text": {
+              "bytes": 2076672,
+              "sha256": "aaa74bc8b0296302fa95635c34ee1c4cb7a88a88dac850bb103fe64ed13c79e0"
+            },
+            "install_name": "/usr/lib/libobjc.A.dylib",
+            "symbol_table_entries": 937,
+            "symbol_string_bytes": 8788772,
+            "selected_symbols": [],
+            "uuid": "d8dce7276c203150bdcbd105266b7968",
+            "minimum_ios": "8.4.0",
+            "sdk_ios": "8.4.0"
+          }
+        }
+      ],
+      "magic": "dyld_v1   armv7",
+      "image_count": 661,
+      "backrow_standalone_images": []
+    }
+  ],
+  "bundles": [
+    {
+      "path": "/Applications/AdSheet.app/Info.plist",
+      "sha256": "48332be86c5c5620da03b3e16045155e2df2e191e3cd0c56cb780c4592f69a65",
+      "CFBundleIdentifier": "com.apple.AdSheetPhone",
+      "CFBundleExecutable": "AdSheet",
+      "CFBundleVersion": "1.0",
+      "CFBundlePackageType": "APPL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/Applications/AppleTV.app/FeedResources/Shared.resources/Info.plist",
+      "sha256": "d50e662a7989068117d221fe3c3e9d9a7479134d8b3dd8516ad5445289bd6d97",
+      "CFBundleIdentifier": "com.apple.apple-tv.feedresources.shared"
+    },
+    {
+      "path": "/Applications/AppleTV.app/Info.plist",
+      "sha256": "f2fb496226afdd8733b16f9880a3315110ad6b68dc57b32994d098b34ec3482b",
+      "CFBundleIdentifier": "com.apple.lowtide",
+      "CFBundleExecutable": "AppleTV",
+      "CFBundleVersion": "7.9",
+      "CFBundlePackageType": "APPL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/Applications/Family.app/Info.plist",
+      "sha256": "1175391c697e55913c076b21cfaf97763b04dcaa6f01bd86d0e05560f0d9a4e1",
+      "CFBundleIdentifier": "com.apple.family",
+      "CFBundleExecutable": "Family",
+      "CFBundleVersion": "1",
+      "CFBundlePackageType": "APPL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/Applications/ShareBear.app/Info.plist",
+      "sha256": "0fd310447e421ba0c72af335ddf7279bb02012f876f9e7a9c5da9fe51c0b61be",
+      "CFBundleIdentifier": "com.apple.CloudKit.ShareBear",
+      "CFBundleExecutable": "ShareBear",
+      "CFBundleVersion": "1",
+      "CFBundlePackageType": "APPL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/Applications/WhatsNew.app/Info.plist",
+      "sha256": "57183f513237d3aa9f1133dab67d2d380cf153abce14a3b0912d1c40c55ed67b",
+      "CFBundleIdentifier": "com.apple.appletv.WhatsNew",
+      "CFBundleExecutable": "WhatsNew",
+      "CFBundleVersion": "1.1",
+      "CFBundlePackageType": "APPL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Extensions/AppleTVIR.kext/Plugins/AppleTVIR.plugin/Info.plist",
+      "sha256": "4a7d9eda7f5c8243b2aa5a72458fd3e1b857d5327187ee3e7075ecba2569ff5f",
+      "CFBundleIdentifier": "com.apple.plugin.AppleTVIR",
+      "CFBundleExecutable": "AppleTVIR",
+      "CFBundleVersion": "150.2",
+      "CFBundlePackageType": "BNDL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Extensions/IMGSGX543GLDriver.bundle/Info.plist",
+      "sha256": "6ea614897b226507134c3c3570e8a8fcad0a82fdae48b66eb1ee6fb3785e6b9b",
+      "CFBundleIdentifier": "com.apple.IMGSGX543GLDriver",
+      "CFBundleExecutable": "IMGSGX543GLDriver",
+      "CFBundleVersion": "115.5",
+      "CFBundlePackageType": "BNDL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/AVFoundation.framework/Info.plist",
+      "sha256": "67525c2419915b8732c0e6dc4df95035c41149805a6c3bd5603ac8dd2509a46d",
+      "CFBundleIdentifier": "com.apple.avfoundation",
+      "CFBundleExecutable": "AVFoundation",
+      "CFBundleVersion": "888.151",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/CFNetwork.framework/Info.plist",
+      "sha256": "1ecdf41c43fb855df39af1c9d03004e1845d6d669aa2074dd5b5a29bc9bd2f01",
+      "CFBundleIdentifier": "com.apple.CFNetwork",
+      "CFBundleExecutable": "CFNetwork",
+      "CFBundleVersion": "711.5.6",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/CoreFoundation.framework/Info.plist",
+      "sha256": "f31b5f2fa7b593fd4e014398bc8d0ef4a1acc42292e7720db1db97a4b4cc0b2d",
+      "CFBundleIdentifier": "com.apple.CoreFoundation",
+      "CFBundleExecutable": "CoreFoundation",
+      "CFBundleVersion": "1146",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/CoreMedia.framework/Info.plist",
+      "sha256": "ff453fbd687b3204bc741da47f91cc90b95201866f798c30ba61592575991062",
+      "CFBundleIdentifier": "com.apple.CoreMedia",
+      "CFBundleExecutable": "CoreMedia",
+      "CFBundleVersion": "1562.80",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/JavaScriptCore.framework/Info.plist",
+      "sha256": "37d2a4cb0d5c18650eee4390ad53f6a0918691ac83ad2f11d6c5587f3cf20923",
+      "CFBundleIdentifier": "com.apple.JavaScriptCore",
+      "CFBundleExecutable": "JavaScriptCore",
+      "CFBundleVersion": "8600.1.4.17.5",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/MediaToolbox.framework/Info.plist",
+      "sha256": "9ebae6ae572a85bead13f53efd5661f6707cd9caaa0f6621dfcb39e4251a4f10",
+      "CFBundleIdentifier": "com.apple.MediaToolbox",
+      "CFBundleExecutable": "MediaToolbox",
+      "CFBundleVersion": "1562.80",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/Security.framework/CloudKeychainProxy.bundle/Info.plist",
+      "sha256": "7a8f63acebd22fe1c6536a484f78a2531531b51a8f2e2a0f3a377b23000f2250",
+      "CFBundleIdentifier": "com.apple.security.cloudkeychainproxy3",
+      "CFBundleExecutable": "CloudKeychainProxy",
+      "CFBundleVersion": "",
+      "CFBundlePackageType": "BNDL",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/Security.framework/Info.plist",
+      "sha256": "9cc8325f8c41552497f3ba880c637501a0075d84ec00ed514ca634a86cac9692",
+      "CFBundleIdentifier": "com.apple.Security",
+      "CFBundleExecutable": "Security",
+      "CFBundleVersion": "",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/Frameworks/VideoToolbox.framework/Info.plist",
+      "sha256": "eea2440fc031fd1cf4e0184554891eb03dbc66eeb9bd7f620b5ecd0b42e89ad3",
+      "CFBundleIdentifier": "com.apple.VideoToolbox",
+      "CFBundleExecutable": "VideoToolbox",
+      "CFBundleVersion": "1562.80",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/AirPlayReceiver.framework/Info.plist",
+      "sha256": "ed8fcd6e6bd25f33998a69a71aac9c7c6dc7dbbf9280a5a12a578b8aa7daaca9",
+      "CFBundleIdentifier": "com.apple.AirPlayReceiver",
+      "CFBundleExecutable": "AirPlayReceiver",
+      "CFBundleVersion": "220.68",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/AppleTVServices.framework/Info.plist",
+      "sha256": "9efbd80932f4790de54aeb9f4cec9c8d14f2013c9ad5787a93416bf037681587",
+      "CFBundleIdentifier": "com.apple.atv.AppleTVServices",
+      "CFBundleExecutable": "AppleTVServices",
+      "CFBundleVersion": "2.1",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/AppleVXD375Framework.framework/Info.plist",
+      "sha256": "3d4edffff4989f5256bcd69f4c889c1a0c9011d9997f2b5f84db39043d4d3c52",
+      "CFBundleIdentifier": "com.apple.AppleVXD375Framework",
+      "CFBundleExecutable": "AppleVXD375Framework",
+      "CFBundleVersion": "5.17.0",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/AppleVXD390Framework.framework/Info.plist",
+      "sha256": "af882a9e3d7aa9e48ab8ec6dbbf3dc3dbe3f1d55b5b6c20471d370f91dd54a9e",
+      "CFBundleIdentifier": "com.apple.AppleVXD390Framework",
+      "CFBundleExecutable": "AppleVXD390Framework",
+      "CFBundleVersion": "5.29.3",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/Info.plist",
+      "sha256": "9038d59e3b1a9bfc788256340f27bcb04e18fb04b353763e702b3d1fae4d080b",
+      "CFBundleIdentifier": "com.apple.managedconfiguration",
+      "CFBundleExecutable": "ManagedConfiguration",
+      "CFBundleVersion": "1.0",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/MDM.framework/Info.plist",
+      "sha256": "ccb7340d95f868c0ffcdbcf873bf3934cc4a7c303da146e75a9d6238a43d7c4a",
+      "CFBundleIdentifier": "com.apple.managedconfiguration.mdm",
+      "CFBundleExecutable": "MDM",
+      "CFBundleVersion": "1",
+      "CFBundlePackageType": "FMWK",
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "DTSDKName": "iphoneos8.4.internal",
+      "DTSDKBuild": "12H606",
+      "DTXcode": "0630",
+      "DTXcodeBuild": "6D543s",
+      "MinimumOSVersion": "8.4"
+    }
+  ],
+  "appliances": [
+    {
+      "path": "/Applications/AppleTV.app/Computers.appliance",
+      "sha256": "cc63c3324485f6fb2073003c7285581c85666f3a7fa8e7742a351445a5ce6752",
+      "FRApplianceIdentifier": "com.apple.frontrow.appliance.computers",
+      "FRPrincipalClass": "COMPUTERSAppliance",
+      "FRPrimaryAppliance": true,
+      "FRRemoteAppliance": true,
+      "FRAppliancePreferedOrderValue": "5"
+    },
+    {
+      "path": "/Applications/AppleTV.app/Movies.appliance",
+      "sha256": "abb923731184cf560a117c9b9c550a02f4dd2a69a479633f13d76fc57b8f4635",
+      "FRApplianceIdentifier": "com.apple.frontrow.appliance.movies",
+      "FRPrincipalClass": "ATVMoviesAppliance",
+      "FRPrimaryAppliance": true,
+      "FRRemoteAppliance": true,
+      "FRAppliancePreferedOrderValue": 2
+    },
+    {
+      "path": "/Applications/AppleTV.app/Music.appliance",
+      "sha256": "4f67ad20260f17c9afb0b6ac7e91b189beb40bd5b353f9ae09fb1df4fd86de3e",
+      "FRApplianceIdentifier": "com.apple.frontrow.appliance.music",
+      "FRPrincipalClass": "ATVMusicAppliance",
+      "FRPrimaryAppliance": true,
+      "FRAppliancePreferedOrderValue": 4
+    },
+    {
+      "path": "/Applications/AppleTV.app/Settings.appliance",
+      "sha256": "8b9eac559b3574ea1c636199ba33c9a6ea1c41368d9eee6dfc49bf3aa1ae9194",
+      "FRApplianceIdentifier": "com.apple.frontrow.appliance.settings",
+      "FRPrincipalClass": "SETTINGSAppliance",
+      "FRPrimaryAppliance": true,
+      "FRRemoteAppliance": true,
+      "FRAppliancePreferedOrderValue": 6
+    },
+    {
+      "path": "/Applications/AppleTV.app/TVShows.appliance",
+      "sha256": "2759389c0c3ae1dac7661673813ee731c4d7acdc535e47942c7a3fa1f0bbe6ac",
+      "FRApplianceIdentifier": "com.apple.frontrow.appliance.tv",
+      "FRPrincipalClass": "ATVTVShowsAppliance",
+      "FRPrimaryAppliance": true,
+      "FRRemoteAppliance": true,
+      "FRAppliancePreferedOrderValue": 3.0
+    }
+  ],
+  "services": [
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.appletv.atvmigration.plist",
+      "label": "com.apple.appletv.atvmigration",
+      "program": "/usr/libexec/atvmigration"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.backboardd.plist",
+      "label": "com.apple.backboardd",
+      "program": "/usr/libexec/backboardd"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.fairplayd.T1.plist",
+      "label": "com.apple.fairplayd.T1",
+      "program": "/usr/sbin/fairplayd.T1"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.managedconfiguration.profiled.plist",
+      "label": "com.apple.managedconfiguration.profiled",
+      "program": "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/Support/profiled"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.mDNSResponder.plist",
+      "label": "com.apple.mDNSResponder.reloaded",
+      "program": "/usr/sbin/mDNSResponder"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.mDNSResponderHelper.plist",
+      "label": "com.apple.mDNSResponderHelper.reloaded",
+      "program": "/usr/sbin/mDNSResponderHelper"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.mediaartworkd.plist",
+      "label": "com.apple.mediaartworkd",
+      "program": "/System/Library/PrivateFrameworks/MediaServices.framework/Support/mediaartworkd"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.medialibraryd.plist",
+      "label": "com.apple.medialibraryd",
+      "program": "/System/Library/PrivateFrameworks/MusicLibrary.framework/Support/medialibraryd"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.mediaremoted.plist",
+      "label": "com.apple.mediaremoted",
+      "program": "/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.mediaserverd.plist",
+      "label": "com.apple.mediaserverd",
+      "program": "/usr/sbin/mediaserverd"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.mediastream.mstreamd.plist",
+      "label": "com.apple.mediastream.mstreamd",
+      "program": "/System/Library/PrivateFrameworks/MediaStream.framework/Support/mstreamd"
+    },
+    {
+      "path": "/System/Library/LaunchDaemons/com.apple.mobile.lockdown.plist",
+      "label": "com.apple.mobile.lockdown",
+      "program": "/usr/libexec/lockdownd"
+    }
+  ],
+  "resources": [
+    {
+      "path": "/Applications/AppleTV.app/Actions.plist",
+      "bytes": 430,
+      "sha256": "d470b74c924f74fabfe4643738ef0f5909b8e0e165a4e7543ca0008abf0d7b6c"
+    },
+    {
+      "path": "/Applications/AppleTV.app/atv.xsd",
+      "bytes": 94372,
+      "sha256": "6df02a88054ac9abf752bbbf4c2aee35dc0846ac18bdabd55c352b4555d650bb"
+    },
+    {
+      "path": "/Applications/AppleTV.app/ATVAppJavaScript.js",
+      "bytes": 9604,
+      "sha256": "1e6207c0e7ecc60f9dd7cb88baff99d18846c74c0833c04edec4e4ca3591faf2"
+    },
+    {
+      "path": "/Applications/AppleTV.app/AugmentedPartners.plist",
+      "bytes": 191,
+      "sha256": "eaa3188a51ff771aa5e2e902220cea6153844451a7a3ddee9de0e62875e87775"
+    },
+    {
+      "path": "/Applications/AppleTV.app/CPSDKBase.xsd",
+      "bytes": 22881,
+      "sha256": "ae2963065e2cac435c3386a72f3d9e69da124e4efd99d5c43570e4e95d3f1bce"
+    },
+    {
+      "path": "/Applications/AppleTV.app/StoreFront.plist",
+      "bytes": 1573,
+      "sha256": "e989ee0f09f5991cbc3783d937e6efd7ebb34c11f146f2172cbec907e7c1db3e"
+    },
+    {
+      "path": "/Applications/AppleTV.app/Templates.plist",
+      "bytes": 1198,
+      "sha256": "72b9ca08bfb153dd4b573463216d00af313c578cb63cdb9d80313e7020b3e30c"
+    },
+    {
+      "path": "/Applications/AppleTV.app/Trailers.plist",
+      "bytes": 215,
+      "sha256": "2f1b582ba4d977cacceeea6b8e267e2d8d022c00be10b1aaf10a9244ded264be"
+    },
+    {
+      "path": "/System/Library/CoreServices/SystemVersion.plist",
+      "bytes": 470,
+      "sha256": "16132541d704c9f6b33b19e9e80304e64d02814533eb4dc528ce45c47dce58a6"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/YouTubeATV.framework/English.lproj/InfoPlist.strings",
+      "bytes": 125,
+      "sha256": "9f6f3bb5b68e961eeea7772772974bc0f7643364a270977412ddb6d5abadb411"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/YouTubeATV.framework/English.lproj/Localizable.strings",
+      "bytes": 300,
+      "sha256": "aa80b5eea35f14ed9e0f5f3637acca9b2c0137daf1d3e1b20684ebe7368adc15"
+    }
+  ]
+}

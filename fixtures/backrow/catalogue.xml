@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<atv>
+  <body>
+    <listWithPreview id="catalogue">
+      <header>
+        <simpleHeader>
+          <title>Biblioteca de prueba</title>
+        </simpleHeader>
+      </header>
+      <menu>
+        <sections>
+          <menuSection>
+            <items>
+              <twoLineMenuItem id="sample-480p" onSelect="atv.loadURL('https://legacy-revival.invalid/480p.xml')">
+                <label>Patrón de vídeo 480p</label>
+                <label2>H.264 · AAC-LC</label2>
+                <preview>
+                  <crossFadePreview>
+                    <image>https://legacy-revival.invalid/media/480p.jpg</image>
+                  </crossFadePreview>
+                </preview>
+              </twoLineMenuItem>
+              <twoLineMenuItem id="sample-720p" onSelect="atv.loadURL('https://legacy-revival.invalid/720p.xml')">
+                <label>Patrón de vídeo 720p</label>
+                <label2>H.264 · AAC-LC</label2>
+                <preview>
+                  <crossFadePreview>
+                    <image>https://legacy-revival.invalid/media/720p.jpg</image>
+                  </crossFadePreview>
+                </preview>
+              </twoLineMenuItem>
+              <twoLineMenuItem id="sample-1080p" onSelect="atv.loadURL('https://legacy-revival.invalid/1080p.xml')">
+                <label>Patrón de vídeo 1080p</label>
+                <label2>H.264 · AAC-LC</label2>
+                <preview>
+                  <crossFadePreview>
+                    <image>https://legacy-revival.invalid/media/1080p.jpg</image>
+                  </crossFadePreview>
+                </preview>
+              </twoLineMenuItem>
+            </items>
+          </menuSection>
+        </sections>
+      </menu>
+    </listWithPreview>
+  </body>
+</atv>

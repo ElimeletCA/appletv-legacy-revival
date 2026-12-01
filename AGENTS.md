@@ -1,0 +1,10 @@
+# Contexto para continuar AppleTV Legacy Revival
+
+- Objetivo exacto: AppleTV3,1, A1427, J33AP, S5L8942X, ARMv7, Apple TV Software 7.9, build 12H1006. El IPSW identifica 8.4.4 como versión del sistema y 8.4.3 como valor de MarketingVersion.
+- Objetivo funcional: catálogo, búsqueda y reproducción con mando IR y, si es viable de forma autorizada, YouTube. Autonomía A3 es la meta. Orden de evaluación: firmware original, aplicaciones propias en firmware original, viabilidad documental de ejecución nativa con jailbreak, adaptación externa mínima, intermediario completo.
+- Fase actual offline respecto al dispositivo y la infraestructura del propietario. Consulta pública y análisis estático local autorizados. Consulta [SECURITY.md](SECURITY.md) antes de cualquier prueba. El mando IR aún estaba pendiente al cerrar esta fase.
+- El IPSW y el árbol de archivos regulares ya se adquirieron y verificaron. Reutiliza los metadatos y las herramientas de [reproducción](docs/reproducir-offline.md). El comando de extracción indiscriminada rechazó enlaces HFSX. Usa la selección verificada de archivos regulares.
+- BackRow en este build se investiga a partir de Lowtide, sus descriptores y AppleTVServices. No asumir que existe como framework independiente ni extrapolar resultados de A1469 o tvOS. La PoC XML cumple el XSD del firmware y navega en un mock. El objeto Mach-O ARMv7 de la PoC nativa prueba compilación relocatable.
+- Usa los niveles CONFIRMADO-FUENTE, CONFIRMADO-FIRMWARE, VALIDADO-OFFLINE, VALIDADO-FÍSICO, HIPÓTESIS, BLOQUEADO y DESCARTADO. Registra evidencia y distingue capacidades técnicas, permisos del servicio y resultados sobre hardware.
+- Lee [STATUS.md](STATUS.md), [DECISIONS.md](DECISIONS.md) y [HANDOFF.md](HANDOFF.md). M2 dejó una appliance experimental y una receta macOS con Kit de PlexATV3 fijado. Todavía falta enlazarla con el SDK oficial y comprobar la carga.
+- Preserva archivos existentes. Excluye firmware, SDK, credenciales y artefactos de Git. El propietario autorizó publicar el repositorio de este proyecto en GitHub y actualizar `main` al cerrar hitos auditados. Mantén el alcance de privacidad y licencias.

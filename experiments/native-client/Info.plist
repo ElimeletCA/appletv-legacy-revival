@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>LegacyRevival</string>
+    <key>CFBundleIdentifier</key>
+    <string>org.appletvlegacyrevival.frontrow.appliance</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon.png</string>
+    <key>CFBundleName</key>
+    <string>Legacy Revival</string>
+    <key>CFBundlePackageType</key>
+    <string>BNDL</string>
+    <key>CFBundleSignature</key>
+    <string>fnrw</string>
+    <key>CFBundleSupportedPlatforms</key>
+    <array><string>iPhoneOS</string></array>
+    <key>CFBundleVersion</key>
+    <string>0.1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>FRApplianceName</key>
+    <string>Legacy Revival</string>
+    <key>FRApplianceDataSourceType</key>
+    <string>All</string>
+    <key>FRAppliancePreferedOrderValue</key>
+    <integer>1</integer>
+    <key>FRHideIfNoCategories</key>
+    <false/>
+    <key>FRRemoteAppliance</key>
+    <true/>
+    <key>MinimumOSVersion</key>
+    <string>8.0</string>
+    <key>NSPrincipalClass</key>
+    <string>LRAppliance</string>
+</dict>
+</plist>
