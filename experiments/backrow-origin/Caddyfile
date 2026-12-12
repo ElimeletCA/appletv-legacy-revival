@@ -1,0 +1,21 @@
+{
+	admin off
+	persist_config off
+	storage file_system {$M11_STORAGE_ROOT}
+	servers {
+		protocols h1 h2
+	}
+	auto_https off
+}
+
+https://catalogo.legacy-revival.test:8443 {
+	bind localhost
+	tls {$M11_CERT_FILE} {$M11_KEY_FILE} {
+		protocols tls1.2 tls1.3
+	}
+	root * {$M11_SITE_ROOT}
+	@xml path *.xml
+	header @xml Content-Type "application/xml; charset=utf-8"
+	header X-Content-Type-Options nosniff
+	file_server
+}

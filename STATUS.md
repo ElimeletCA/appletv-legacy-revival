@@ -1,4 +1,4 @@
-# Estado M10 al 12 de diciembre de 2026
+# Estado M11 al 12 de diciembre de 2026
 
 | Gate | Evidencia | Estado |
 | --- | --- | --- |
@@ -8,6 +8,7 @@
 | 4 · Multimedia en stock | Bloomberg reproduce de Internet mediante IR, sin teléfono, ordenador ni VPS. KORTV también reproduce vídeo según el propietario | Ambos VALIDADO-FÍSICO. Menú de 16 iconos documentado. Controles y dependencias de KORTV pendientes |
 | Runtime de canales | Bloomberg histórico usó plantillas XML de Apple y backend Java/Tomcat propio. El propietario no vio opción de introducir enlaces en Bloomberg o KORTV | Sin entrada XML propia acreditada |
 | Flickr | El propietario confirmó reproducción de un vídeo en el A1427. Flickr documenta álbumes y vídeo de usuario | VALIDADO-FÍSICO para vídeo. Álbum propio y sus dependencias pendientes |
+| Catálogo alojado | Caddy sirvió los XML y MP4 propios por HTTPS en loopback. Rangos y rechazo de confianza incorrecta verificados | VALIDADO-OFFLINE en macOS. NO-GO en VPS hasta acreditar entrada stock y TLS válido en A1427 |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
@@ -18,4 +19,4 @@
 
 **32 % global.** Bloomberg alcanza A3 en el recorrido observado de una app original. La autonomía y ejecución de Legacy Revival en el Apple TV siguen sin acreditar. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
 
-[Informe M10](reports/m10-runtime-de-canales.md) · [Informe M9](reports/m9-alternativas-funcionales.md) · [Matriz M8](reports/m8-matriz-de-decision.md) · [Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
+[Informe M11](reports/m11-origen-vps.md) · [Informe M10](reports/m10-runtime-de-canales.md) · [Informe M9](reports/m9-alternativas-funcionales.md) · [Matriz M8](reports/m8-matriz-de-decision.md) · [Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
