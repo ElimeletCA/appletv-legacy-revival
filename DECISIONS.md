@@ -25,3 +25,7 @@ El cargador, la appliance y las capacidades del proveedor tienen comprobaciones 
 El SDK moderno carece de libSystem para ARMv7. Se mantiene la receta de SDK 8.4 y ld64-242 para el bundle. La sesión IR empieza por aplicaciones existentes y reproducción desde el menú. Compartir en casa es candidato para aislar el decodificador con un archivo propio y depende de una biblioteca en un host. Solo se evalúa si la sesión visual lo justifica y el propietario autoriza cualquier configuración necesaria. Se mantiene A0 hasta observar un recorrido que sustente otra clasificación.
 
 La ruta modificada queda como evaluación documental de compatibilidad. Los métodos existentes varían por placa y build. La necesidad de controlador USB host pertenece a métodos concretos, y la capacidad del Arduino disponible queda por verificar. [Evidencia M4/M5](reports/m4-m5-macos-y-stock.md)
+
+## M6 · Criterio de paso a una prueba nativa
+
+El bundle existente conserva sus huellas. La firma estructural y la integridad offline dejan por acreditar la autorización y el cargador para A1427 / 12H1006. Los precedentes públicos cubren partes de la combinación y el hardware de preparación disponible sigue por confirmar. Se mantiene el orden de decisión: identificar reproducción stock, evaluar el MP4 compartido con autorización y reservar la ejecución nativa para un entorno cuyo cargador esté acreditado. [Matriz de compatibilidad M6](reports/m6-viabilidad-nativa.md#matriz-de-alternativas-sin-compras)
