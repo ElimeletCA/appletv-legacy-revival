@@ -1,4 +1,4 @@
-# Estado M11 al 12 de diciembre de 2026
+# Estado M12 al 12 de diciembre de 2026
 
 | Gate | Evidencia | Estado |
 | --- | --- | --- |
@@ -9,6 +9,7 @@
 | Runtime de canales | Bloomberg histórico usó plantillas XML de Apple y backend Java/Tomcat propio. El propietario no vio opción de introducir enlaces en Bloomberg o KORTV | Sin entrada XML propia acreditada |
 | Flickr | El propietario confirmó reproducción de un vídeo en el A1427. Flickr documenta álbumes y vídeo de usuario | VALIDADO-FÍSICO para vídeo. Álbum propio y sus dependencias pendientes |
 | Catálogo alojado | Caddy sirvió los XML y MP4 propios por HTTPS en loopback. Rangos y rechazo de confianza incorrecta verificados | VALIDADO-OFFLINE en macOS. NO-GO en VPS hasta acreditar entrada stock y TLS válido en A1427 |
+| Servicio Dokploy | Contenido generado desde un clon limpio. Caddy verificado localmente para salud, MP4 y rangos | Build Docker, despliegue y prueba AirPlay en A1427 pendientes |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
