@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Prueba multimedia e IFrame de YouTube</title>
+
+<h1>Prueba multimedia e IFrame de YouTube</h1>
+<dl aria-live="polite">
+  <dt>JavaScript ES5</dt><dd id="javascript">Pendiente</dd>
+  <dt>HTML5 vídeo</dt><dd id="html5">Pendiente</dd>
+  <dt>postMessage entre marcos</dt><dd id="messages">Pendiente</dd>
+  <dt>Protocolo de la página</dt><dd id="page-protocol">Pendiente</dd>
+  <dt>MP4 H.264/AAC</dt><dd id="media">Pulsa el control del vídeo local</dd>
+  <dt>API HTTPS de YouTube</dt><dd id="https">Pendiente</dd>
+  <dt>IFrame onReady</dt><dd id="ready">Pendiente</dd>
+  <dt>IFrame onError</dt><dd id="error">Sin evento</dd>
+  <dt>IFrame onStateChange</dt><dd id="state">Sin evento</dd>
+</dl>
+
+<video id="sample" controls preload="none" width="320" height="180" src="sample.mp4"></video>
+
+<p>
+  <label for="video-id">ID de un vídeo autorizado para inserción</label>
+  <input id="video-id" value="M7lc1UVf-VE" maxlength="11">
+  <button id="load" type="button">Abrir IFrame oficial</button>
+</p>
+<div id="player"></div>
+<button id="play" type="button" disabled>Reproducir en el IFrame</button>
+
+<script>
+(function () {
+    "use strict";
+
+    var origin = window.location.protocol + "//" + window.location.host;
+    var message = "legacy-revival-probe:frame";
+    if (window.location.search === "?frame=postmessage" && window.parent !== window) {
+        window.parent.postMessage(message, origin);
+        return;
+    }
+
+    function element(id) {
+        return document.getElementById(id);
+    }
+
+    function report(id, value) {
+        element(id).textContent = value;
+    }
+
+    report("javascript", "OK: ejecutó el script ES5");
+    report("page-protocol", window.location.protocol);
+
+    var video = element("sample");
+    report("html5", typeof video.canPlayType === "function" ? "OK: elemento video" : "API no disponible");
+    video.addEventListener("timeupdate", function () {
+        if (video.currentTime > 0 && video.videoWidth > 0) {
+            report("media", "Reproduciendo " + video.videoWidth + " × " + video.videoHeight);
+        }
+    });
+    video.addEventListener("error", function () {
+        report("media", "Error multimedia " + video.error.code);
+    });
+
+    if (typeof window.postMessage === "function" && /^https?:$/.test(window.location.protocol)) {
+        var frame = document.createElement("iframe");
+        frame.hidden = true;
+        var timeout = window.setTimeout(function () {
+            report("messages", "Sin respuesta del marco");
+            window.removeEventListener("message", receive);
+        }, 4000);
+        var receive = function (event) {
+            if (event.origin === origin && event.source === frame.contentWindow && event.data === message) {
+                window.clearTimeout(timeout);
+                window.removeEventListener("message", receive);
+                report("messages", "OK: origen y marco verificados");
+            }
+        };
+        window.addEventListener("message", receive);
+        frame.src = "?frame=postmessage";
+        document.body.appendChild(frame);
+    } else {
+        report("messages", "Se requiere postMessage y un origen HTTP(S)");
+    }
+
+    var states = {
+        "-1": "Sin iniciar", "0": "Finalizado", "1": "Reproduciendo",
+        "2": "En pausa", "3": "Cargando", "5": "Preparado"
+    };
+
+    element("load").onclick = function () {
+        var id = element("video-id").value;
+        if (!/^https?:$/.test(window.location.protocol) || !/^[A-Za-z0-9_-]{11}$/.test(id)) {
+            report("error", "Se requiere un origen HTTP(S) y un ID de 11 caracteres");
+            return;
+        }
+
+        element("load").disabled = true;
+        report("https", "Solicitando API oficial por HTTPS");
+        var readyTimeout = window.setTimeout(function () {
+            report("ready", "Sin evento tras 20 segundos");
+        }, 20000);
+
+        window.onYouTubeIframeAPIReady = function () {
+            report("https", "OK: API oficial cargada por HTTPS");
+            new window.YT.Player("player", {
+                width: 400,
+                height: 225,
+                videoId: id,
+                playerVars: { origin: origin, playsinline: 1 },
+                events: {
+                    onReady: function (event) {
+                        window.clearTimeout(readyTimeout);
+                        report("ready", "OK: onReady");
+                        element("play").disabled = false;
+                        element("play").onclick = function () {
+                            event.target.playVideo();
+                        };
+                    },
+                    onError: function (event) {
+                        window.clearTimeout(readyTimeout);
+                        report("error", "Código " + event.data);
+                    },
+                    onStateChange: function (event) {
+                        report("state", event.data + ": " + (states[event.data] || "Estado desconocido"));
+                    }
+                }
+            });
+        };
+
+        var api = document.createElement("script");
+        api.src = "https://www.youtube.com/iframe_api";
+        api.onerror = function () {
+            window.clearTimeout(readyTimeout);
+            report("https", "Error al cargar el script HTTPS");
+        };
+        document.head.appendChild(api);
+    };
+}());
+</script>
+</html>
