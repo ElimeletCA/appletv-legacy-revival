@@ -30,7 +30,7 @@ media="$here/../multimedia/output"
 for name in 480p 720p 1080p; do
     test -s "$media/$name.mp4" || { echo "Missing fixture $name.mp4" >&2; exit 1; }
 done
-build="$here/build"
+build="${LR_BUILD_DIR:-$here/build}"
 bundle="$build/LegacyRevival.frappliance"
 if [[ -e "$bundle" ]]; then
     echo "The output bundle already exists. Preserve it under a new name before rebuilding." >&2
@@ -45,7 +45,7 @@ target=(-target armv7-apple-ios8.0 -isysroot "$SDK_84")
 objc=(-fobjc-arc -fvisibility=hidden -DKIT_PREFIX_LK -include "$kit/Core/PXKit.h"
       -I"$kit/Core" -I"$kit/UI")
 objects=()
-for file in "$here/LegacyRevival.m" "$kit/Core/PXRuntime.m" "$kit/Core/PXLog.m" "$kit/UI/PXScreen.m"; do
+for file in "$here/LegacyRevival.m" "$here/remote_catalogue.m" "$kit/Core/PXRuntime.m" "$kit/Core/PXLog.m" "$kit/UI/PXScreen.m"; do
     object="$stage/$(basename "$file" .m).o"
     xcrun clang "${target[@]}" "${objc[@]}" -Os -Wall -c "$file" -o "$object"
     objects+=("$object")
@@ -56,7 +56,22 @@ xcrun clang "${target[@]}" -mlinker-version=242 -fuse-ld="$LD64_242" -bundle \
     -framework QuartzCore -framework CoreGraphics -framework AVFoundation -framework CoreMedia \
     -o "$product/LegacyRevival"
 ldid -S "$product/LegacyRevival"
-cp "$here/Info.plist" "$product/Info.plist"
+python3 - "$here/Info.plist" "$product/Info.plist" "${LR_CATALOGUE_URL:-}" <<'PYCONFIG'
+from pathlib import Path
+import plistlib
+import sys
+from urllib.parse import urlsplit
+
+source, destination, url = sys.argv[1:]
+info = plistlib.loads(Path(source).read_bytes())
+if url:
+    parts = urlsplit(url)
+    if (parts.scheme != "https" or not parts.hostname or parts.username or parts.password
+            or parts.query or parts.fragment or parts.path != "/catalogue.json"):
+        raise SystemExit("LR_CATALOGUE_URL must be an HTTPS URL ending in /catalogue.json")
+    info["LRCatalogueURL"] = url
+Path(destination).write_bytes(plistlib.dumps(info))
+PYCONFIG
 python3 "$here/make_icon.py" "$product/AppIcon.png"
 cp "$product/AppIcon.png" "$product/MenuIcon.png"
 cp "$media/480p.mp4" "$media/720p.mp4" "$media/1080p.mp4" "$product/Media/"

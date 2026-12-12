@@ -2,7 +2,7 @@
 
 Investigación y prototipos para recuperar un Apple TV de tercera generación discontinuado como reproductor controlado con mando IR. La prioridad es la autonomía del dispositivo. El primer gran objetivo funcional es consultar y reproducir YouTube mediante interfaces oficiales. Un VPS se contempla como último recurso si se demuestra una dependencia técnica.
 
-El objetivo es **A1427 / AppleTV3,1 / J33AP**, build **12H1006**. Se verificaron offline la extracción del firmware, pantallas XML, navegación simulada, cuatro muestras multimedia y un objeto ARMv7. M2 añadió el código de una appliance Objective-C para probar el catálogo y AVPlayer con archivos locales. Quedan pendientes el enlace con el SDK y el enlazador históricos, el punto de entrada en el firmware original, la carga del bundle, el mando y la reproducción en hardware. El IFrame oficial de YouTube permanece sin validar en el equipo.
+El objetivo es **A1427 / AppleTV3,1 / J33AP**, build **12H1006**. Se verificaron offline la extracción del firmware, pantallas XML, navegación simulada, cuatro muestras multimedia y un objeto ARMv7. La appliance Objective-C está compilada, enlazada y verificada offline para ARMv7. M14.1 añade catálogo remoto HTTPS en Dokploy con fallback local y AVPlayer. Siguen pendientes la carga autorizada, la ejecución de la appliance y sus controles en hardware. El IFrame oficial de YouTube permanece sin validar en el equipo.
 
 El proyecto es independiente y carece de afiliación con Apple, Google, YouTube o Plex. El código original se ofrece bajo licencia MIT. El build reutiliza un subconjunto del Kit de PlexATV3. PlexConnect y pyatv aportan referencias de XML y control, y las fuentes documentan los proyectos consultados y sus licencias.
 

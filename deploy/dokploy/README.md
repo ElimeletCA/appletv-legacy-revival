@@ -3,7 +3,7 @@
 1. Crear un servicio **Docker Compose** con origen Git: [ElimeletCA/appletv-legacy-revival](https://github.com/ElimeletCA/appletv-legacy-revival), rama `main`, Compose Path `deploy/dokploy/docker-compose.yml`. El contexto del build es la raíz. El Dockerfile está en `deploy/dokploy/Dockerfile`.
 2. En **Environment**, definir `PUBLIC_ORIGIN` como el origen HTTPS real del dominio propio, sin ruta ni barra final. Guardar el dato solo en el panel privado.
 3. En **Domains → Add Domain**, configurar ese hostname, servicio `origin`, Container Port `80`, Path `/`, HTTPS activo y un certificado público válido. Apuntar el DNS autoritativo de ese hostname al VPS desde el proveedor DNS. No editar el DNS del televisor. Traefik gestiona el acceso exterior. [Configuración de dominios](https://github.com/Dokploy/terraform-provider-dokploy#-features)
-4. Pulsar **Deploy**. Verificar servicio saludable, `/health` (200 y `ok`), `/`, `/index.xml`, `/media/480p.mp4`, `/media/720p.mp4`, `/media/1080p.mp4`, `/media/continuidad-480p.mp4` y `/youtube.html`. Un GET con `Range: bytes=0-1023` sobre un MP4 debe responder 206.
+4. Pulsar **Deploy**. Verificar servicio saludable, `/health` (200 y `ok`), `/`, `/index.xml`, `/catalogue.json` (cliente nativo M14.1), `/media/480p.mp4`, `/media/720p.mp4`, `/media/1080p.mp4`, `/media/continuidad-480p.mp4` y `/youtube.html`. Un GET con `Range: bytes=0-1023` sobre un MP4 debe responder 206.
 
 `docker compose -f deploy/dokploy/docker-compose.yml build` genera los medios y su catálogo desde los scripts del repositorio. Compose solo declara el puerto interno 80. El arranque ajusta las URLs del catálogo al origen configurado. El XML y la sonda HTML siguen requiriendo un anfitrión compatible si se quieren abrir directamente en el televisor.
 

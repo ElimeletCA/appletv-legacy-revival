@@ -1,4 +1,4 @@
-# Estado M14 al 12 de diciembre de 2026
+# Estado M14.1 al 12 de diciembre de 2026
 
 | Gate | Evidencia | Estado |
 | --- | --- | --- |
@@ -12,6 +12,7 @@
 | Servicio Dokploy | Contenido generado desde un clon limpio. Caddy verificado localmente para salud, MP4 y rangos | Desplegado. Reproducción HTTPS iniciada por AirPlay, imagen/audio y pausa/reanudación VALIDADO-FÍSICO |
 | M13 · Continuidad tras desconectar emisor | Prueba omitida por decisión del propietario | NO VERIFICADA |
 | M14 · Navegación autónoma | Flickr descartado por el propietario. Los tres clips siguen disponibles en Dokploy | Pendiente acreditar una entrada autorizada desde Inicio en A1427 / 12H1006 |
+| M14.1 · Cliente HTTPS | Manifiesto JSON de Dokploy y appliance compilada con catálogo remoto, miniaturas, reintento y fallback local | VALIDADO-OFFLINE: parser, navegación local y bundle ARMv7. Pendientes redeploy, carga y prueba física |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
@@ -20,6 +21,6 @@
 | YouTube | Sonda ES5 validada en el Mac: HTML5, postMessage, MP4 local, API HTTPS, onReady, reproducción y callback de error | Anfitrión y prueba física en A1427 pendientes |
 | 5 · Continuidad | PlexATV3 v1.3.0 coincide en formato, mínimo y SDK, y comparte nueve dependencias directas | Carga nativa BLOQUEADA. Falta un cargador autorizado validado para A1427 / 12H1006 |
 
-**32 % global.** Bloomberg alcanza A3 en el recorrido observado de una app original. La autonomía y ejecución de Legacy Revival en el Apple TV siguen sin acreditar. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
+**35 % global**, estimación conservadora por el cliente remoto implementado y validado offline. Bloomberg alcanza A3 en el recorrido observado de una app original. La autonomía y ejecución de Legacy Revival en el Apple TV siguen sin acreditar. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
 
-[Informe M11](reports/m11-origen-vps.md) · [Informe M10](reports/m10-runtime-de-canales.md) · [Informe M9](reports/m9-alternativas-funcionales.md) · [Matriz M8](reports/m8-matriz-de-decision.md) · [Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
+[M14.1](docs/m14-1-catalogo-remoto.md) · [Informe M11](reports/m11-origen-vps.md) · [Informe M10](reports/m10-runtime-de-canales.md) · [Informe M9](reports/m9-alternativas-funcionales.md) · [Matriz M8](reports/m8-matriz-de-decision.md) · [Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
