@@ -12,6 +12,6 @@
 
 ## PoC física mínima
 
-Primero identificar en Flickr un álbum accesible desde Inicio mediante IR. Si hace falta preparar un álbum, usar una cuenta autorizada y únicamente las muestras sintéticas `480p.mp4`, `720p.mp4` y `1080p.mp4`. Subidas, publicación y cambios de cuenta requieren autorización específica. Tras la preparación, dejar de usar Mac y teléfono. Desde Inicio tras despertar el Apple TV, abrir Flickr, localizar el álbum, comprobar que figuran los tres títulos, seleccionar uno, verificar imagen y sonido, regresar con Menú y seleccionar un segundo título. Registrar cada etapa.
+El propietario abrió Flickr desde Inicio y vio Explorar, Tu Flickr y Buscar. Falta verificar qué muestra Tu Flickr y si un álbum propio es accesible mediante IR. [Portal oficial de vinculación](https://www.flickr.com/appletv) Si hace falta preparar un álbum, usar una cuenta autorizada y únicamente las muestras sintéticas `480p.mp4`, `720p.mp4` y `1080p.mp4`. Subidas, publicación y cambios de cuenta requieren autorización específica. Tras la preparación, dejar de usar Mac y teléfono. Desde Inicio tras despertar el Apple TV, abrir Flickr, localizar el álbum, comprobar que figuran los tres títulos, seleccionar uno, verificar imagen y sonido, regresar con Menú y seleccionar un segundo título. Registrar cada etapa.
 
 Un PASS acredita navegación autónoma por un catálogo propio alojado en Flickr. Abrir nuestra interfaz XML o servir los vídeos desde Dokploy vía ese catálogo son resultados independientes. M14 queda pendiente de esa prueba física. **Avance global: 32 %.**
