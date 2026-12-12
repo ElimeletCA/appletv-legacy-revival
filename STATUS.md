@@ -1,15 +1,13 @@
-# Estado M3 al 1 de diciembre de 2026
+# Estado M4/M5 al 12 de diciembre de 2026
 
-| Área | Evidencia | Estado |
+| Gate | Evidencia | Estado |
 | --- | --- | --- |
-| Entorno | Windows 11 x64, Python 3.11.9, Node 24.19.0, FFmpeg y Git locales | H0 completo |
-| Firmware | IPSW exacto de Apple, SHA-256 verificado, 11.914 archivos regulares extraídos | H1 completo |
-| Arquitectura interna | Contraste focalizado de clases, selectores, perfiles y símbolos YouTubeATV de 12H1006 | H2 avanzado. Registro en stock y persistencia pendientes |
-| Arquitectura candidata | Catálogo local con host BackRow y AVPlayer, Kit de PlexATV3 fijado | H3 documentado. Carga real pendiente |
-| Pruebas | Evidencia M1 anterior. M2 verificó los metadatos, el icono y la sintaxis del build | H4 parcial para el cliente nuevo. SDK y enlace Mach-O completo pendientes |
-| Ejecución en Apple TV | Firmware original. AirPlay histórico confirmado por el propietario | H5–H10 pendientes |
-| YouTube | Búsqueda y metadatos documentados. Compatibilidad del IFrame oficial pendiente | H8 bloqueado para reproducción |
+| 1 · Entorno macOS | Repositorio recuperado, Xcode y Rosetta comprobados, Kit fijado y auditor pre-push activo | VALIDADO-OFFLINE |
+| 2 · Build nativo | Clang emitió un objeto Objective-C ARMv7 de prueba. El SDK moderno carece de libSystem para ARMv7. Muestras y catálogo comprobados localmente | BLOQUEADO por SDK 8.4 y ld64-242 de Apple. Build completo, verificador y huella pendientes |
+| 3 · Mando IR | Mando genérico recibido según el propietario. Sesión de uso normal preparada | VALIDADO-FÍSICO pendiente |
+| 4 · Multimedia en stock | Apple documenta Compartir en casa y H.264/AAC. MP4 propio de 480p generado y decodificado en el Mac | Entrada física y reproducción pendientes |
+| 5 · Continuidad | Prioridad para aplicaciones originales y build local en paralelo. Evidencia y bloqueos registrados | Publicación de investigación independiente de H10 |
 
-Estimación conservadora del objetivo completo: **25 % global, 0 % validación física nueva y autonomía observada A0**. M3 incorporó la auditoría de publicación y corrigió el manejo de fallos de inicialización, estado y pausa del reproductor. El bundle sigue sin compilar ni enlazar en macOS.
+**25 % global, 0 % de validación física nueva y autonomía observada A0**, con AirPlay histórico comunicado por el propietario. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
 
-El siguiente paso offline es enlazar y examinar el bundle en macOS con el SDK y ld64 de Apple. La primera verificación física autorizada sigue siendo registrar el menú y el mando IR en stock. [Continuación](HANDOFF.md)
+[Informe M4/M5](reports/m4-m5-macos-y-stock.md) · [Continuación](HANDOFF.md)
