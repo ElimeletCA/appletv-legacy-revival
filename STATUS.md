@@ -11,7 +11,7 @@
 | Catálogo alojado | Caddy sirvió los XML y MP4 propios por HTTPS en loopback. Rangos y rechazo de confianza incorrecta verificados | VALIDADO-OFFLINE en macOS. NO-GO en VPS hasta acreditar entrada stock y TLS válido en A1427 |
 | Servicio Dokploy | Contenido generado desde un clon limpio. Caddy verificado localmente para salud, MP4 y rangos | Desplegado. Reproducción HTTPS iniciada por AirPlay, imagen/audio y pausa/reanudación VALIDADO-FÍSICO |
 | M13 · Continuidad tras desconectar emisor | Prueba omitida por decisión del propietario | NO VERIFICADA |
-| M14 · Navegación autónoma | PoC de tres clips preparada para un álbum Flickr accesible mediante IR | Pendiente de validar álbum, selección y reproducción desde Inicio |
+| M14 · Navegación autónoma | Flickr descartado por el propietario. Los tres clips siguen disponibles en Dokploy | Pendiente acreditar una entrada autorizada desde Inicio en A1427 / 12H1006 |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
