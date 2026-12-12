@@ -6,7 +6,8 @@
 | 2 · Build nativo | Compilación Objective-C, enlace y empaquetado completos. `LegacyRevival.frappliance` ARMv7 de 32 bits, iOS 8.0, SDK 8.4. Verificador y huellas registrados | APROBADO · VALIDADO-OFFLINE. Carga y ejecución pendientes |
 | 3 · Mando IR | El propietario confirmó despertar, cuatro flechas, selección, Menú, Ajustes, regreso a Inicio, apertura de aplicaciones multimedia y vídeo. Volumen fuera del criterio | APROBADO para navegación básica · VALIDADO-FÍSICO, 8/8 |
 | 4 · Multimedia en stock | Bloomberg reproduce de Internet mediante IR, sin teléfono, ordenador ni VPS. KORTV también reproduce vídeo según el propietario | Ambos VALIDADO-FÍSICO. Menú de 16 iconos documentado. Controles y dependencias de KORTV pendientes |
-| Runtime de canales | Bloomberg histórico usó plantillas XML de Apple y backend Java/Tomcat propio. Arquitectura del cliente legado de KORTV sin precisar | Sin entrada de catálogo propio acreditada en las dos apps |
+| Runtime de canales | Bloomberg histórico usó plantillas XML de Apple y backend Java/Tomcat propio. El propietario no vio opción de introducir enlaces en Bloomberg o KORTV | Sin entrada XML propia acreditada |
+| Flickr | El propietario confirmó reproducción de un vídeo en el A1427. Flickr documenta álbumes y vídeo de usuario | VALIDADO-FÍSICO para vídeo. Álbum propio y sus dependencias pendientes |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
