@@ -1,4 +1,4 @@
-# Estado M9 al 12 de diciembre de 2026
+# Estado M10 al 12 de diciembre de 2026
 
 | Gate | Evidencia | Estado |
 | --- | --- | --- |
@@ -6,6 +6,7 @@
 | 2 · Build nativo | Compilación Objective-C, enlace y empaquetado completos. `LegacyRevival.frappliance` ARMv7 de 32 bits, iOS 8.0, SDK 8.4. Verificador y huellas registrados | APROBADO · VALIDADO-OFFLINE. Carga y ejecución pendientes |
 | 3 · Mando IR | El propietario confirmó despertar, cuatro flechas, selección, Menú, Ajustes, regreso a Inicio, apertura de aplicaciones multimedia y vídeo. Volumen fuera del criterio | APROBADO para navegación básica · VALIDADO-FÍSICO, 8/8 |
 | 4 · Multimedia en stock | Bloomberg reproduce de Internet mediante IR, sin teléfono, ordenador ni VPS. KORTV también reproduce vídeo según el propietario | Ambos VALIDADO-FÍSICO. Menú de 16 iconos documentado. Controles y dependencias de KORTV pendientes |
+| Runtime de canales | Bloomberg histórico usó plantillas XML de Apple y backend Java/Tomcat propio. Arquitectura del cliente legado de KORTV sin precisar | Sin entrada de catálogo propio acreditada en las dos apps |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
@@ -16,4 +17,4 @@
 
 **32 % global.** Bloomberg alcanza A3 en el recorrido observado de una app original. La autonomía y ejecución de Legacy Revival en el Apple TV siguen sin acreditar. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
 
-[Informe M9](reports/m9-alternativas-funcionales.md) · [Matriz M8](reports/m8-matriz-de-decision.md) · [Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
+[Informe M10](reports/m10-runtime-de-canales.md) · [Informe M9](reports/m9-alternativas-funcionales.md) · [Matriz M8](reports/m8-matriz-de-decision.md) · [Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
