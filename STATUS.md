@@ -7,7 +7,7 @@
 | 3 · Mando IR | El propietario confirmó despertar, cuatro flechas, selección, Menú, Ajustes, regreso a Inicio, apertura de aplicaciones multimedia y vídeo. Volumen fuera del criterio | APROBADO para navegación básica · VALIDADO-FÍSICO, 8/8 |
 | 4 · Multimedia en stock | Bloomberg reproduce de Internet mediante IR, sin teléfono, ordenador ni VPS. KORTV también reproduce vídeo según el propietario | Ambos VALIDADO-FÍSICO. Menú de 16 iconos documentado. Controles y dependencias de KORTV pendientes |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
-| USB · Diagnóstico del Apple TV | Preparada sesión corta en modo normal para reconocimiento y lectura de datos de producto disponibles | Autorizado. Sin detección USB en la primera comprobación |
+| USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
 | 5 · Continuidad | Las dos huellas del bundle coinciden. Matriz de hardware y compatibilidad actualizada | Carga nativa BLOQUEADA. Falta acreditar entorno autorizado y cargador compatible para A1427 / 12H1006 |
 

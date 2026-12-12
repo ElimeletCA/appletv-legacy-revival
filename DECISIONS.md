@@ -32,7 +32,7 @@ El bundle existente conserva sus huellas. La firma estructural y la integridad o
 
 ## M7 · Referencia de reproducción autónoma en stock
 
-Bloomberg acredita el recorrido deseado de selección IR y reproducción directa en una app original. El propietario también confirmó vídeo en KORTV. La foto del menú acredita la visibilidad de TED y Podcasts. La disponibilidad de un canal oficial y de elementos XML multimedia deja abierta la comprobación de una entrada autorizada para código propio. USB serie del Arduino identifica un periférico. Su capacidad host queda por comprobar. Se prioriza corroborar qué modelo, build y cargador intervienen en el precedente de PlexATV3. [Resultado físico](reports/m7-diagnostico-dirigido.md)
+Bloomberg acredita el recorrido deseado de selección IR y reproducción directa en una app original. El propietario también confirmó vídeo en KORTV. La foto del menú acredita la visibilidad de TED y Podcasts. La disponibilidad de un canal oficial y de elementos XML multimedia deja abierta la comprobación de una entrada autorizada para código propio. La lectura por USB en modo normal confirmó AppleTV3,1 / 12H1006. Ese servicio no acredita autorización de carga. USB serie del Arduino identifica un periférico. Su capacidad host queda por comprobar. Se prioriza corroborar qué modelo, build y cargador intervienen en el precedente de PlexATV3. [Resultado físico](reports/m7-diagnostico-dirigido.md)
 
 ### Comparación por aplicación
 
