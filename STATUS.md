@@ -1,13 +1,14 @@
-# Estado M4/M5 al 12 de diciembre de 2026
+# Estado M4.1/M5.1 al 12 de diciembre de 2026
 
 | Gate | Evidencia | Estado |
 | --- | --- | --- |
 | 1 · Entorno macOS | Repositorio recuperado, Xcode y Rosetta comprobados, Kit fijado y auditor pre-push activo | VALIDADO-OFFLINE |
-| 2 · Build nativo | Clang emitió un objeto Objective-C ARMv7 de prueba. El SDK moderno carece de libSystem para ARMv7. Muestras y catálogo comprobados localmente | BLOQUEADO por SDK 8.4 y ld64-242 de Apple. Build completo, verificador y huella pendientes |
-| 3 · Mando IR | Mando genérico recibido según el propietario. Sesión de uso normal preparada | VALIDADO-FÍSICO pendiente |
-| 4 · Multimedia en stock | Apple documenta Compartir en casa y H.264/AAC. MP4 propio de 480p generado y decodificado en el Mac | Entrada física y reproducción pendientes |
-| 5 · Continuidad | Prioridad para aplicaciones originales y build local en paralelo. Evidencia y bloqueos registrados | Publicación de investigación independiente de H10 |
+| 2 · Build nativo | Compilación Objective-C, enlace y empaquetado completos. `LegacyRevival.frappliance` ARMv7 de 32 bits, iOS 8.0, SDK 8.4. Verificador y huellas registrados | APROBADO · VALIDADO-OFFLINE. Carga y ejecución pendientes |
+| 3 · Mando IR | El propietario confirmó despertar, cuatro flechas, selección, Menú, Ajustes, regreso a Inicio, apertura de aplicaciones multimedia y vídeo. Volumen fuera del criterio | APROBADO para navegación básica · VALIDADO-FÍSICO, 8/8 |
+| 4 · Multimedia en stock | Vídeo reproducido desde la interfaz original según el propietario. MP4 propio de 480p validado en el Mac | Parcial. Fuente exacta, pausa, reanudación, MP4 propio en el equipo y autonomía pendientes |
+| DMAP · Control desde el Mac | Un servicio respondió a la consulta dirigida autorizada. El mando anunciado no apareció en el televisor | Emparejamiento BLOQUEADO y pulsaciones pendientes |
+| 5 · Continuidad | Paquete local, evidencia sanitizada y requisito de carga identificado para A1427 / 12H1006 | Publicación de investigación independiente de H10 |
 
-**25 % global, 0 % de validación física nueva y autonomía observada A0**, con AirPlay histórico comunicado por el propietario. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
+**30 % global y A0 como último nivel de autonomía acreditado**, con AirPlay histórico comunicado por el propietario. La sesión IR acredita control y reproducción, con la dependencia de esa reproducción por determinar. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
 
-[Informe M4/M5](reports/m4-m5-macos-y-stock.md) · [Continuación](HANDOFF.md)
+[Informe M4.1/M5.1](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
