@@ -1,0 +1,29 @@
+{
+	admin off
+	persist_config off
+	auto_https off
+}
+
+:80 {
+	root * /srv
+	@xml path *.xml
+	header @xml Content-Type "application/xml; charset=utf-8"
+	header X-Content-Type-Options nosniff
+
+	# Only media responses, without addresses, request headers or query strings.
+	log {
+		format filter {
+			wrap json
+			fields {
+				request delete
+				resp_headers delete
+				user_id delete
+			}
+		}
+	}
+	@other not path /media/*.mp4 /sample.mp4
+	log_skip @other
+
+	respond /health "ok" 200
+	file_server
+}

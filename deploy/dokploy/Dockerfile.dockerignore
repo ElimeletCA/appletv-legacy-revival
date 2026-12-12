@@ -1,0 +1,14 @@
+**
+!experiments/
+!experiments/backrow-ui/
+!experiments/backrow-ui/catalog.py
+!experiments/multimedia/
+!experiments/multimedia/samples.py
+!experiments/youtube-probe/
+!experiments/youtube-probe/index.html
+!deploy/
+!deploy/dokploy/
+!deploy/dokploy/build.py
+!deploy/dokploy/index.html
+!deploy/dokploy/Caddyfile
+!deploy/dokploy/start.sh
