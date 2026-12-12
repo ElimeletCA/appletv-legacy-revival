@@ -1,4 +1,4 @@
-# Estado M7 al 12 de diciembre de 2026
+# Estado M8 al 12 de diciembre de 2026
 
 | Gate | Evidencia | Estado |
 | --- | --- | --- |
@@ -9,8 +9,10 @@
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
-| 5 · Continuidad | Las dos huellas del bundle coinciden. Matriz de hardware y compatibilidad actualizada | Carga nativa BLOQUEADA. Falta acreditar entorno autorizado y cargador compatible para A1427 / 12H1006 |
+| Menú stock | El propietario comprobó que todas las apps listadas son visibles. Apple documenta el menú para apps integradas | VALIDADO-FÍSICO. Sin vía soportada de instalación propia acreditada |
+| YouTube | TLS 1.2 CBC y cadena con raíz R1 verificados desde el Mac en tres hosts. Sintaxis ES5 en dos scripts de entrada | VALIDADO-OFFLINE para esas pruebas. Anfitrión y reproducción en A1427 pendientes |
+| 5 · Continuidad | PlexATV3 v1.3.0 coincide en formato, mínimo y SDK, y comparte nueve dependencias directas | Carga nativa BLOQUEADA. Falta un cargador autorizado validado para A1427 / 12H1006 |
 
 **32 % global.** Bloomberg alcanza A3 en el recorrido observado de una app original. La autonomía y ejecución de Legacy Revival en el Apple TV siguen sin acreditar. La presencia de YouTubeATV y WebKit en 12H1006 está CONFIRMADA-FIRMWARE. La reproducción oficial actual sigue BLOQUEADA para validación hasta acreditar un punto de entrada y un entorno web compatible.
 
-[Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
+[Matriz M8](reports/m8-matriz-de-decision.md) · [Informe M7](reports/m7-diagnostico-dirigido.md) · [Informe M6](reports/m6-viabilidad-nativa.md) · [Evidencia de build e IR](reports/m4-1-m5-1-build-e-ir.md) · [Continuación](HANDOFF.md)
