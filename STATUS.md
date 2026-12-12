@@ -12,7 +12,7 @@
 | Servicio Dokploy | Contenido generado desde un clon limpio. Caddy verificado localmente para salud, MP4 y rangos | Desplegado. Reproducción HTTPS iniciada por AirPlay, imagen/audio y pausa/reanudación VALIDADO-FÍSICO |
 | M13 · Continuidad tras desconectar emisor | Prueba omitida por decisión del propietario | NO VERIFICADA |
 | M14 · Navegación autónoma | Flickr descartado por el propietario. Los tres clips siguen disponibles en Dokploy | Pendiente acreditar una entrada autorizada desde Inicio en A1427 / 12H1006 |
-| M14.1 · Cliente HTTPS | Manifiesto JSON de Dokploy y appliance compilada con catálogo remoto, miniaturas, reintento y fallback local | VALIDADO-OFFLINE: parser, navegación local y bundle ARMv7. Pendientes redeploy, carga y prueba física |
+| M14.1 · Cliente HTTPS | Manifiesto JSON de Dokploy y appliance compilada con catálogo remoto, miniaturas, reintento y fallback local | VALIDADO-OFFLINE: parser, navegación local y bundle ARMv7. Redeploy verificado. Carga autorizada y prueba física pendientes |
 | DMAP · Control desde el Mac | Un servicio respondió al intento autorizado de M5.1. El mando anunciado no apareció | Aplazado. IR cubre la navegación |
 | USB · Diagnóstico del Apple TV | Reconocido en modo normal. Lectura autorizada: AppleTV3,1, versión interna 8.4.4 y build 12H1006 | VALIDADO-FÍSICO. Consulta de lectura sin iniciar emparejamiento |
 | Arduino | Junior Software Academy identificado por USB como Uno (2341:0043). Serie CDC disponible en macOS | VALIDADO-OFFLINE para comunicación con el Mac. USB host y compatibilidad con el A1427 pendientes |
